@@ -1,0 +1,11390 @@
+
+
+
+1000+ AI Models for 3D Asset Generation
+
+مكتبة الألف نموذج: توليد المجسمات ثلاثية الأبعاد بالذكاء الاصطناعي AI
+
+1. TRELLIS.2
+
+GitHub:
+
+ https://github.com/microsoft/TRELLIS.2
+
+Hugging Face:
+
+ https://huggingface.co/microsoft/TRELLIS.2
+
+
+2. Hunyuan3D-2.1
+
+GitHub:
+
+ https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1
+
+Hugging Face:
+
+ https://huggingface.co/tencent/Hunyuan3D-2.1
+
+
+3. Hunyuan3D-2.0
+
+GitHub:
+
+ https://github.com/Tencent/Hunyuan3D-2
+
+Hugging Face:
+
+ https://huggingface.co/tencent/Hunyuan3D-2
+
+
+4. Hunyuan3D-2.5
+
+GitHub:
+
+ https://github.com/Tencent-Hunyuan/Hunyuan3D-2.5
+
+Hugging Face:
+
+ https://huggingface.co/tencent/Hunyuan3D-2.5
+
+
+5. TRELLIS
+
+GitHub:
+
+ https://github.com/microsoft/TRELLIS
+
+Hugging Face:
+
+ https://huggingface.co/microsoft/TRELLIS-image-large
+
+
+6. Hunyuan3D-1
+
+GitHub:
+
+ https://github.com/Tencent/Hunyuan3D-1
+
+Hugging Face:
+
+ https://huggingface.co/tencent/Hunyuan3D-1
+
+
+7. Stable Fast 3D (SF3D)
+
+GitHub:
+
+ https://github.com/Stability-AI/stable-fast-3d
+
+Hugging Face:
+
+ https://huggingface.co/stabilityai/stable-fast-3d
+
+
+8. TripoSR
+
+GitHub:
+
+ https://github.com/VAST-AI-Research/TripoSR
+
+Hugging Face:
+
+ https://huggingface.co/stabilityai/TripoSR
+
+
+9. InstantMesh
+
+GitHub:
+
+ https://github.com/TencentARC/InstantMesh
+
+Hugging Face:
+
+ https://huggingface.co/TencentARC/InstantMesh
+
+
+10. TripoSG
+
+GitHub:
+
+ https://github.com/VAST-AI-Research/TripoSG
+
+Hugging Face:
+
+ https://huggingface.co/VAST-AI/TripoSG
+
+
+11. CRM — Convolutional Reconstruction Model
+
+GitHub:
+
+ https://github.com/cccntu/CRM
+
+Hugging Face:
+
+ https://huggingface.co/ccrma/CRM
+
+
+12. One-2-3-45
+
+GitHub:
+
+ https://github.com/One-2-3-45/One-2-3-45
+
+Hugging Face:
+
+ https://huggingface.co/One-2-3-45
+
+
+13. Wonder3D
+
+GitHub:
+
+ https://github.com/xxlong0/Wonder3D
+
+Hugging Face:
+
+ https://huggingface.co/flamehaze/Wonder3D
+
+
+14. OpenLRM
+
+GitHub:
+
+ https://github.com/3DTopia/OpenLRM
+
+Hugging Face:
+
+ https://huggingface.co/zju3dv/DUSt3R_ViTLarge_BaseDecoder_512_dpt
+
+
+15. InstantMesh++
+
+GitHub:
+
+ https://github.com/TencentARC/InstantMesh
+
+Hugging Face:
+
+ https://huggingface.co/TencentARC/InstantMesh
+
+
+16. Shap-E
+
+GitHub:
+
+ https://github.com/openai/shap-e
+
+Hugging Face:
+
+ https://huggingface.co/openai/shap-e
+
+
+17. Point-E
+
+GitHub:
+
+ https://github.com/openai/point-e
+
+Hugging Face:
+
+ https://huggingface.co/openai/point-e
+
+
+18. DreamGaussian
+
+GitHub:
+
+ https://github.com/dreamgaussian/dreamgaussian
+
+Hugging Face:
+
+ https://huggingface.co/datasets/dreamgaussian
+
+
+19. Wonder3D-MVDiffusion
+
+GitHub:
+
+ https://github.com/xxlong0/Wonder3D
+
+Hugging Face:
+
+ https://huggingface.co/flamehaze/Wonder3D
+
+
+20. Zero123++
+
+GitHub:
+
+ https://github.com/SUDO-AI-3D/zero123plus
+
+Hugging Face:
+
+ https://huggingface.co/sudo-ai/zero123plus-v1.2
+
+
+21. Zero-1-to-3
+
+GitHub:
+
+ https://github.com/cvlab-columbia/zero123
+
+Hugging Face:
+
+ https://huggingface.co/cvlab/zero123
+
+
+22. SyncDreamer
+
+GitHub:
+
+ https://github.com/liuyuan-pal/SyncDreamer
+
+Hugging Face:
+
+ https://huggingface.co/fffiloni/SyncDreamer
+
+
+23. Dust3R
+
+GitHub:
+
+ https://github.com/naver/dust3r
+
+Hugging Face:
+
+ https://huggingface.co/naver/DUSt3R_ViTLarge_BaseDecoder_512_dpt
+
+
+24. MASt3R
+
+GitHub:
+
+ https://github.com/naver/mast3r
+
+Hugging Face:
+
+ https://huggingface.co/naver/MASt3R_ViTLarge_BaseDecoder_512_catmlpdpt_metric
+
+
+25. VGGT
+
+GitHub:
+
+ https://github.com/facebookresearch/vggt
+
+Hugging Face:
+
+ https://huggingface.co/facebook/VGGT-1B
+
+
+26. DUSt3R
+
+GitHub:
+
+ https://github.com/naver/dust3r
+
+Hugging Face:
+
+ https://huggingface.co/naver/DUSt3R_ViTLarge_BaseDecoder_512_dpt
+
+
+27. MVDream
+
+GitHub:
+
+ https://github.com/bytedance/MVDream
+
+Hugging Face:
+
+ https://huggingface.co/ashawkey/mvdream-sd2.1-diffusers
+
+
+28. Real3D
+
+GitHub:
+
+ https://github.com/unique1i/Real3D
+
+Hugging Face:
+
+ https://huggingface.co/collections/3d-ai
+
+
+29. LGM — Large Multi-View Gaussian Model
+
+GitHub:
+
+ https://github.com/3DTopia/LGM
+
+Hugging Face:
+
+ https://huggingface.co/ashawkey/LGM
+
+
+30. Instant3D
+
+GitHub:
+
+ https://github.com/TencentARC/Instant3D
+
+Hugging Face:
+
+ https://huggingface.co/TencentARC/Instant3D
+
+
+31. GaussianDreamer
+
+GitHub:
+
+ https://github.com/hustvl/GaussianDreamer
+
+Hugging Face:
+
+ https://huggingface.co/models?search=GaussianDreamer
+
+
+32. Text2Mesh
+
+GitHub:
+
+ https://github.com/threedle/text2mesh
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Text2Mesh
+
+
+33. DreamFusion — Open Implementations
+
+GitHub:
+
+ https://github.com/ashawkey/stable-dreamfusion
+
+Hugging Face:
+
+ https://huggingface.co/models?search=DreamFusion
+
+
+34. Magic3D — Open Implementations
+
+GitHub:
+
+ https://github.com/ashawkey/stable-dreamfusion
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Magic3D
+
+
+35. NeRF — Neural Radiance Fields
+
+GitHub:
+
+ https://github.com/yenchenlin/nerf-pytorch
+
+Hugging Face:
+
+ https://huggingface.co/models?search=NeRF
+
+
+36. Instant-NGP
+
+GitHub:
+
+ https://github.com/NVlabs/instant-ngp
+
+Hugging Face:
+
+ https://huggingface.co/models?search=instant-ngp
+
+
+37. NeuS
+
+GitHub:
+
+ https://github.com/Totoro97/NeuS
+
+Hugging Face:
+
+ https://huggingface.co/models?search=NeuS
+
+
+38. NeuS2
+
+GitHub:
+
+ https://github.com/Totoro97/NeuS
+
+Hugging Face:
+
+ https://huggingface.co/models?search=NeuS2
+
+
+39. COLMAP
+
+GitHub:
+
+ https://github.com/colmap/colmap
+
+Hugging Face:
+
+ https://huggingface.co/models?search=COLMAP
+
+
+40. MeshFormer
+
+GitHub:
+
+ https://github.com/meshformer/meshformer
+
+Hugging Face:
+
+ https://huggingface.co/models?search=MeshFormer
+
+
+41. 3DTopia
+
+GitHub:
+
+ https://github.com/3DTopia/3DTopia
+
+Hugging Face:
+
+ https://huggingface.co/models?search=3DTopia
+
+
+42. PointCloud Diffusion
+
+GitHub:
+
+ https://github.com/luost26/diffusion-point-cloud
+
+Hugging Face:
+
+ https://huggingface.co/models?search=point%20cloud%20diffusion
+
+
+43. Point-E
+
+GitHub:
+
+ https://github.com/openai/point-e
+
+Hugging Face:
+
+ https://huggingface.co/openai/point-e
+
+
+44. Shap-E
+
+GitHub:
+
+ https://github.com/openai/shap-e
+
+Hugging Face:
+
+ https://huggingface.co/openai/shap-e
+
+
+45. MeshGPT
+
+GitHub:
+
+ https://github.com/audi/MeshGPT
+
+Hugging Face:
+
+ https://huggingface.co/models?search=MeshGPT
+
+
+46. 3D Gaussian Splatting
+
+GitHub:
+
+ https://github.com/graphdeco-inria/gaussian-splatting
+
+Hugging Face:
+
+ https://huggingface.co/models?search=3D%20Gaussian%20Splatting
+
+
+47. StreetCrafter
+
+GitHub:
+
+ https://github.com/andy-zhu/StreetCrafter
+
+Hugging Face:
+
+ https://huggingface.co/models?search=StreetCrafter
+
+
+48. HoloDiffusion
+
+GitHub:
+
+ https://github.com/facebookresearch/holo_diffusion
+
+Hugging Face:
+
+ https://huggingface.co/models?search=HoloDiffusion
+
+
+49. Genie — Open Research Implementations
+
+GitHub:
+
+ https://github.com/gaurav-vijay/Genie
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Genie%203D
+
+
+50. DreamGaussian4D
+
+GitHub:
+
+ https://github.com/jasongzy/DreamGaussian4D
+
+Hugging Face:
+
+ https://huggingface.co/models?search=DreamGaussian4D
+
+
+51. HunyuanWorld-1.0
+
+GitHub:
+
+ https://github.com/Tencent-Hunyuan/HunyuanWorld-1.0
+
+Hugging Face:
+
+ https://huggingface.co/tencent/HunyuanWorld-1
+
+
+52. HunyuanWorld-Mirror
+
+GitHub:
+
+ https://github.com/Tencent-Hunyuan/HunyuanWorld-Mirror
+
+Hugging Face:
+
+ https://huggingface.co/tencent/HunyuanWorld-Mirror
+
+
+53. HunyuanWorld-2.0
+
+GitHub:
+
+ https://github.com/Tencent-Hunyuan/HunyuanWorld-2.0
+
+Hugging Face:
+
+ https://huggingface.co/tencent/HY-World-2.0
+
+
+54. Hunyuan3D-2mv
+
+GitHub:
+
+ https://github.com/Tencent-Hunyuan/Hunyuan3D-2
+
+Hugging Face:
+
+ https://huggingface.co/tencent/Hunyuan3D-2mv
+
+
+55. Hunyuan3D-2mini
+
+GitHub:
+
+ https://github.com/Tencent-Hunyuan/Hunyuan3D-2
+
+Hugging Face:
+
+ https://huggingface.co/tencent/Hunyuan3D-2mini
+
+
+56. Hunyuan3D-Omni
+
+GitHub:
+
+ https://github.com/Tencent-Hunyuan/Hunyuan3D-Omni
+
+Hugging Face:
+
+ https://huggingface.co/tencent/Hunyuan3D-Omni
+
+
+57. Pixal3D
+
+GitHub:
+
+ https://github.com/TencentARC/Pixal3D
+
+Hugging Face:
+
+ https://huggingface.co/TencentARC/Pixal3D
+
+
+58. Lyra 2.0
+
+GitHub:
+
+ https://github.com/nv-tlabs/lyra
+
+Hugging Face:
+
+ https://huggingface.co/nvidia/Lyra-2.0
+
+
+59. Lyra 1.0
+
+GitHub:
+
+ https://github.com/nv-tlabs/lyra
+
+Hugging Face:
+
+ https://huggingface.co/nvidia/Lyra-1.0
+
+
+60. Cube 3D
+
+GitHub:
+
+ https://github.com/Roblox/cube
+
+Hugging Face:
+
+ https://huggingface.co/Roblox
+
+
+61. CubePart
+
+GitHub:
+
+ https://github.com/Roblox/cube
+
+Hugging Face:
+
+ https://huggingface.co/Roblox
+
+
+62. Stable Point-Aware 3D
+
+GitHub:
+
+ https://github.com/Stability-AI/stable-point-aware-3d
+
+Hugging Face:
+
+ https://huggingface.co/stabilityai/stable-point-aware-3d
+
+
+63. Stable Fast 3D
+
+GitHub:
+
+ https://github.com/Stability-AI/stable-fast-3d
+
+Hugging Face:
+
+ https://huggingface.co/stabilityai/stable-fast-3d
+
+
+64. TripoSF
+
+GitHub:
+
+ https://github.com/VAST-AI-Research/TripoSF
+
+Hugging Face:
+
+ https://huggingface.co/VAST-AI/TripoSF
+
+
+65. TriplaneGaussian
+
+GitHub:
+
+ https://github.com/VAST-AI-Research/TriplaneGaussian
+
+Hugging Face:
+
+ https://huggingface.co/VAST-AI/TriplaneGaussian
+
+
+66. Apple SHARP
+
+GitHub:
+
+ https://github.com/apple/ml-sharp
+
+Hugging Face:
+
+ https://huggingface.co/apple/Sharp
+
+
+67. Direct3D-S2
+
+GitHub:
+
+ https://github.com/Anything-of-Anything/Direct3D-S2
+
+Hugging Face:
+
+ https://huggingface.co/wushuang98/Direct3D-S2
+
+
+68. Matrix-3D
+
+GitHub:
+
+ https://github.com/SkyworkAI/Matrix-3D
+
+Hugging Face:
+
+ https://huggingface.co/Skywork/Matrix-3D
+
+
+69. MeshAnything V2
+
+GitHub:
+
+ https://github.com/buaacyw/MeshAnything
+
+Hugging Face:
+
+ https://huggingface.co/Yiwen-ntu/MeshAnythingV2
+
+
+70. MeshAnything
+
+GitHub:
+
+ https://github.com/buaacyw/MeshAnything
+
+Hugging Face:
+
+ https://huggingface.co/Yiwen-ntu/MeshAnything
+
+
+71. PartCrafter
+
+GitHub:
+
+ https://github.com/wgsxm/PartCrafter
+
+Hugging Face:
+
+ https://huggingface.co/wgsxm/PartCrafter
+
+
+72. CharacterGen
+
+GitHub:
+
+ https://github.com/HumanAIGC/CharacterGen
+
+Hugging Face:
+
+ https://huggingface.co/zjpshadow/CharacterGen
+
+
+73. LHM — Large Animatable Human Reconstruction Model
+
+GitHub:
+
+ https://github.com/aigc3d/LHM
+
+Hugging Face:
+
+ https://huggingface.co/3DAIGC/LHM
+
+
+74. Miro
+
+GitHub:
+
+ https://github.com/IntimeAI/Miro
+
+Hugging Face:
+
+ https://huggingface.co/IntimeAI/Miro
+
+
+75. UltraShape
+
+GitHub:
+
+ https://github.com/city-super/Ultrashape
+
+Hugging Face:
+
+ https://huggingface.co/infinith/UltraShape
+
+
+76. MapAnything
+
+GitHub:
+
+ https://github.com/facebookresearch/map-anything
+
+Hugging Face:
+
+ https://huggingface.co/facebook/map-anything
+
+
+77. MapAnything-APACHE
+
+GitHub:
+
+ https://github.com/facebookresearch/map-anything
+
+Hugging Face:
+
+ https://huggingface.co/facebook/map-anything-apache
+
+
+78. VGGT
+
+GitHub:
+
+ https://github.com/facebookresearch/vggt
+
+Hugging Face:
+
+ https://huggingface.co/facebook/VGGT-1B
+
+
+79. VGGT Commercial
+
+GitHub:
+
+ https://github.com/facebookresearch/vggt
+
+Hugging Face:
+
+ https://huggingface.co/facebook/VGGT-1B-Commercial
+
+
+80. Pi3
+
+GitHub:
+
+ https://github.com/yyfz233/Pi3
+
+Hugging Face:
+
+ https://huggingface.co/yyfz233/Pi3
+
+
+81. Fast3R
+
+GitHub:
+
+ https://github.com/facebookresearch/fast3r
+
+Hugging Face:
+
+ https://huggingface.co/jedyang97/Fast3R_ViT_Large_512
+
+
+82. SLAM3R
+
+GitHub:
+
+ https://github.com/PKU-VCL-3DV/SLAM3R
+
+Hugging Face:
+
+ https://huggingface.co/siyan824/slam3r_i2p
+
+
+83. MonST3R
+
+GitHub:
+
+ https://github.com/yangyucheng000/MonST3R
+
+Hugging Face:
+
+ https://huggingface.co/Junyi42/MonST3R_PO-TA-S-W_ViTLarge_BaseDecoder_512_dpt
+
+
+84. Depth Anything 3
+
+GitHub:
+
+ https://github.com/DepthAnything/Depth-Anything-3
+
+Hugging Face:
+
+ https://huggingface.co/depth-anything/DA3-BASE
+
+
+85. NVIDIA DVLT
+
+GitHub:
+
+ https://github.com/NVlabs/DVLT
+
+Hugging Face:
+
+ https://huggingface.co/nvidia/dvlt
+
+
+86. NVIDIA Asset Harvester
+
+GitHub:
+
+ https://github.com/NVlabs/asset-harvester
+
+Hugging Face:
+
+ https://huggingface.co/nvidia/asset-harvester
+
+
+87. NVIDIA Instant-NuRec
+
+GitHub:
+
+ https://github.com/NVlabs/instant-nurec
+
+Hugging Face:
+
+ https://huggingface.co/nvidia/instant-nurec
+
+
+88. NVIDIA VGG-TTT
+
+GitHub:
+
+ https://github.com/NVlabs/vgg-ttt
+
+Hugging Face:
+
+ https://huggingface.co/nvidia/vgg-ttt
+
+
+89. InSpace
+
+GitHub:
+
+ https://github.com/GwanHyeong/InSpace
+
+Hugging Face:
+
+ https://huggingface.co/GwanHyeong/InSpace
+
+
+90. ReLi3D
+
+GitHub:
+
+ https://github.com/Stability-AI/ReLi3D
+
+Hugging Face:
+
+ https://huggingface.co/StabilityLabs/ReLi3D
+
+
+91. LATO.2
+
+GitHub:
+
+ https://github.com/0x4c48/LATO
+
+Hugging Face:
+
+ https://huggingface.co/0x4c48/LATO.2
+
+
+92. SceneDreamer
+
+GitHub:
+
+ https://github.com/FrozenBurning/SceneDreamer
+
+Hugging Face:
+
+ https://huggingface.co/FrozenBurning/SceneDreamer
+
+
+93. SpatialGen-1.0
+
+GitHub:
+
+ https://github.com/manycore-research/SpatialGen
+
+Hugging Face:
+
+ https://huggingface.co/manycore-research/SpatialGen-1.0
+
+
+94. ActionMesh
+
+GitHub:
+
+ https://github.com/facebookresearch/ActionMesh
+
+Hugging Face:
+
+ https://huggingface.co/facebook/ActionMesh
+
+
+95. ShapeR
+
+GitHub:
+
+ https://github.com/facebookresearch/ShapeR
+
+Hugging Face:
+
+ https://huggingface.co/facebook/ShapeR
+
+
+96. vfusion3d
+
+GitHub:
+
+ https://github.com/facebookresearch/vfusion3d
+
+Hugging Face:
+
+ https://huggingface.co/facebook/vfusion3d
+
+
+97. DimensionX
+
+GitHub:
+
+ https://github.com/wenqsun/DimensionX
+
+Hugging Face:
+
+ https://huggingface.co/wenqsun/DimensionX
+
+
+98. 3DTopia-XL
+
+GitHub:
+
+ https://github.com/3DTopia/3DTopia
+
+Hugging Face:
+
+ https://huggingface.co/3DTopia/3DTopia-XL
+
+
+99. CraftsMan
+
+GitHub:
+
+ https://github.com/wyysf/CraftsMan
+
+Hugging Face:
+
+ https://huggingface.co/craftsman3d/craftsman
+
+
+100. GenXD
+
+GitHub:
+
+ https://github.com/YuyangZ/genxd
+
+Hugging Face:
+
+ https://huggingface.co/Yuyang-z/genxd
+
+
+101. Michelangelo
+
+GitHub:
+
+ https://github.com/NeuralCarver/Michelangelo
+
+Hugging Face:
+
+ https://huggingface.co/Maikou/Michelangelo
+
+
+102. ImageDream
+
+GitHub:
+
+ https://github.com/bytedance/ImageDream
+
+Hugging Face:
+
+ https://huggingface.co/Peng-Wang/ImageDream
+
+
+103. OpenLRM
+
+GitHub:
+
+ https://github.com/3DTopia/OpenLRM
+
+Hugging Face:
+
+ https://huggingface.co/zxhezexin/openlrm-small-obj-1.0
+
+
+104. Real3D
+
+GitHub:
+
+ https://github.com/Unique1i/Real3D
+
+Hugging Face:
+
+ https://huggingface.co/hwjiang/Real3D
+
+
+105. One-2-3-45
+
+GitHub:
+
+ https://github.com/One-2-3-45/One-2-3-45
+
+Hugging Face:
+
+ https://huggingface.co/One-2-3-45
+
+
+106. One-2-3-45++
+
+GitHub:
+
+ https://github.com/One-2-3-45/One-2-3-45
+
+Hugging Face:
+
+ https://huggingface.co/One-2-3-45
+
+
+107. Wonder3D
+
+GitHub:
+
+ https://github.com/xxlong0/Wonder3D
+
+Hugging Face:
+
+ https://huggingface.co/flamehaze/Wonder3D
+
+
+108. SyncDreamer
+
+GitHub:
+
+ https://github.com/liuyuan-pal/SyncDreamer
+
+Hugging Face:
+
+ https://huggingface.co/fffiloni/SyncDreamer
+
+
+109. MVDream
+
+GitHub:
+
+ https://github.com/bytedance/MVDream
+
+Hugging Face:
+
+ https://huggingface.co/ashawkey/mvdream-sd2.1-diffusers
+
+
+110. LGM
+
+GitHub:
+
+ https://github.com/3DTopia/LGM
+
+Hugging Face:
+
+ https://huggingface.co/ashawkey/LGM
+
+
+111. GaussianDreamer
+
+GitHub:
+
+ https://github.com/hustvl/GaussianDreamer
+
+Hugging Face:
+
+ https://huggingface.co/models?search=GaussianDreamer
+
+
+112. DreamGaussian
+
+GitHub:
+
+ https://github.com/dreamgaussian/dreamgaussian
+
+Hugging Face:
+
+ https://huggingface.co/models?search=DreamGaussian
+
+
+113. DreamGaussian4D
+
+GitHub:
+
+ https://github.com/jasongzy/DreamGaussian4D
+
+Hugging Face:
+
+ https://huggingface.co/models?search=DreamGaussian4D
+
+
+114. HoloDiffusion
+
+GitHub:
+
+ https://github.com/facebookresearch/holo_diffusion
+
+Hugging Face:
+
+ https://huggingface.co/models?search=HoloDiffusion
+
+
+115. NeRF
+
+GitHub:
+
+ https://github.com/yenchenlin/nerf-pytorch
+
+Hugging Face:
+
+ https://huggingface.co/models?search=NeRF
+
+
+116. Instant-NGP
+
+GitHub:
+
+ https://github.com/NVlabs/instant-ngp
+
+Hugging Face:
+
+ https://huggingface.co/models?search=instant-ngp
+
+
+117. NeuS
+
+GitHub:
+
+ https://github.com/Totoro97/NeuS
+
+Hugging Face:
+
+ https://huggingface.co/models?search=NeuS
+
+
+118. NeuS2
+
+GitHub:
+
+ https://github.com/Totoro97/NeuS
+
+Hugging Face:
+
+ https://huggingface.co/models?search=NeuS2
+
+
+119. COLMAP
+
+GitHub:
+
+ https://github.com/colmap/colmap
+
+Hugging Face:
+
+ https://huggingface.co/models?search=COLMAP
+
+
+120. 3D Gaussian Splatting
+
+GitHub:
+
+ https://github.com/graphdeco-inria/gaussian-splatting
+
+Hugging Face:
+
+ https://huggingface.co/models?search=3D%20Gaussian%20Splatting
+
+
+121. TRELLIS-text-xlarge
+
+GitHub:
+
+ https://github.com/microsoft/TRELLIS
+
+Hugging Face:
+
+ https://huggingface.co/microsoft/TRELLIS-text-xlarge
+
+
+122. TRELLIS-text-large
+
+GitHub:
+
+ https://github.com/microsoft/TRELLIS
+
+Hugging Face:
+
+ https://huggingface.co/microsoft/TRELLIS-text-large
+
+
+123. TRELLIS-text-base
+
+GitHub:
+
+ https://github.com/microsoft/TRELLIS
+
+Hugging Face:
+
+ https://huggingface.co/microsoft/TRELLIS-text-base
+
+
+124. LLaMA-Mesh
+
+GitHub:
+
+ https://github.com/nv-tlabs/LLaMA-Mesh
+
+Hugging Face:
+
+ https://huggingface.co/Zhengyi/LLaMA-Mesh
+
+
+125. LLaMA-Mesh-GGUF
+
+GitHub:
+
+ https://github.com/nv-tlabs/LLaMA-Mesh
+
+Hugging Face:
+
+ https://huggingface.co/bartowski/LLaMA-Mesh-GGUF
+
+
+126. BlenderLLM
+
+GitHub:
+
+ https://github.com/ziqinye/BlenderLLM
+
+Hugging Face:
+
+ https://huggingface.co/FreedomIntelligence/BlenderLLM
+
+
+127. Uni-3DAR
+
+GitHub:
+
+ https://github.com/dptech-corp/Uni-3DAR
+
+Hugging Face:
+
+ https://huggingface.co/dptech/Uni-3DAR
+
+
+128. NURBGen
+
+GitHub:
+
+ https://github.com/SadilKhan/NURBGen
+
+Hugging Face:
+
+ https://huggingface.co/SadilKhan/NURBGen
+
+
+129. LDm3D
+
+GitHub:
+
+ https://github.com/Tai-Wang/ldm3d
+
+Hugging Face:
+
+ https://huggingface.co/Intel/ldm3d
+
+
+130. LDm3D-4C
+
+GitHub:
+
+ https://github.com/Tai-Wang/ldm3d
+
+Hugging Face:
+
+ https://huggingface.co/Intel/ldm3d-4c
+
+
+131. LDm3D-SR
+
+GitHub:
+
+ https://github.com/Tai-Wang/ldm3d
+
+Hugging Face:
+
+ https://huggingface.co/Intel/ldm3d-sr
+
+
+132. LDm3D-Pano
+
+GitHub:
+
+ https://github.com/Tai-Wang/ldm3d
+
+Hugging Face:
+
+ https://huggingface.co/Intel/ldm3d-pano
+
+
+133. BrickGPT
+
+GitHub:
+
+ https://github.com/AvaLovelace/BrickGPT
+
+Hugging Face:
+
+ https://huggingface.co/AvaLovelace/BrickGPT
+
+
+134. VoxTell
+
+GitHub:
+
+ https://github.com/mrokuss/VoxTell
+
+Hugging Face:
+
+ https://huggingface.co/mrokuss/VoxTell
+
+
+135. HY-Motion-1.0
+
+GitHub:
+
+ https://github.com/Tencent-Hunyuan/HY-Motion
+
+Hugging Face:
+
+ https://huggingface.co/tencent/HY-Motion-1.0
+
+
+136. Efficient-Cube3D
+
+GitHub:
+
+ https://github.com/TrNi/efficient-cube3d
+
+Hugging Face:
+
+ https://huggingface.co/TrNi/efficient-cube3d
+
+
+137. CubePart
+
+GitHub:
+
+ https://github.com/Roblox/cube
+
+Hugging Face:
+
+ https://huggingface.co/Roblox/cubepart
+
+
+138. Arbor
+
+GitHub:
+
+ https://github.com/Stability-AI/arbor
+
+Hugging Face:
+
+ https://huggingface.co/StabilityLabs/arbor
+
+
+139. NoPo4D
+
+GitHub:
+
+ https://github.com/bralaninopo/nopo4d
+
+Hugging Face:
+
+ https://huggingface.co/bralani01/nopo4d
+
+
+140. Argus-Realsee3D
+
+GitHub:
+
+ https://github.com/RealseeTechnology/argus-realsee3d
+
+Hugging Face:
+
+ https://huggingface.co/RealseeTechnology/argus-realsee3d
+
+
+141. LATO.2
+
+GitHub:
+
+ https://github.com/0x4c48/LATO
+
+Hugging Face:
+
+ https://huggingface.co/0x4c48/LATO.2
+
+
+142. DVLT
+
+GitHub:
+
+ https://github.com/NVlabs/DVLT
+
+Hugging Face:
+
+ https://huggingface.co/nvidia/dvlt
+
+
+143. Instant-NuRec
+
+GitHub:
+
+ https://github.com/NVlabs/instant-nurec
+
+Hugging Face:
+
+ https://huggingface.co/nvidia/instant-nurec
+
+
+144. Asset Harvester
+
+GitHub:
+
+ https://github.com/NVlabs/asset-harvester
+
+Hugging Face:
+
+ https://huggingface.co/nvidia/asset-harvester
+
+
+145. Sharp
+
+GitHub:
+
+ https://github.com/apple/ml-sharp
+
+Hugging Face:
+
+ https://huggingface.co/apple/Sharp
+
+
+146. Pi3
+
+GitHub:
+
+ https://github.com/yyfz233/Pi3
+
+Hugging Face:
+
+ https://huggingface.co/yyfz233/Pi3
+
+
+147. Fast3R
+
+GitHub:
+
+ https://github.com/facebookresearch/fast3r
+
+Hugging Face:
+
+ https://huggingface.co/jedyang97/Fast3R_ViT_Large_512
+
+
+148. SLAM3R
+
+GitHub:
+
+ https://github.com/PKU-VCL-3DV/SLAM3R
+
+Hugging Face:
+
+ https://huggingface.co/siyan824/slam3r_i2p
+
+
+149. SLAM3R-L2W
+
+GitHub:
+
+ https://github.com/PKU-VCL-3DV/SLAM3R
+
+Hugging Face:
+
+ https://huggingface.co/siyan824/slam3r_l2w
+
+
+150. MonST3R
+
+GitHub:
+
+ https://github.com/yangyucheng000/MonST3R
+
+Hugging Face:
+
+ https://huggingface.co/Junyi42/MonST3R_PO-TA-S-W_ViTLarge_BaseDecoder_512_dpt
+
+
+151. Depth Anything 3
+
+GitHub:
+
+ https://github.com/DepthAnything/Depth-Anything-3
+
+Hugging Face:
+
+ https://huggingface.co/depth-anything/DA3-BASE
+
+
+152. ReLi3D
+
+GitHub:
+
+ https://github.com/Stability-AI/ReLi3D
+
+Hugging Face:
+
+ https://huggingface.co/StabilityLabs/ReLi3D
+
+
+153. InSpace
+
+GitHub:
+
+ https://github.com/GwanHyeong/InSpace
+
+Hugging Face:
+
+ https://huggingface.co/GwanHyeong/InSpace
+
+
+154. SceneDreamer
+
+GitHub:
+
+ https://github.com/FrozenBurning/SceneDreamer
+
+Hugging Face:
+
+ https://huggingface.co/FrozenBurning/SceneDreamer
+
+
+155. ImageDream
+
+GitHub:
+
+ https://github.com/bytedance/ImageDream
+
+Hugging Face:
+
+ https://huggingface.co/Peng-Wang/ImageDream
+
+
+156. LucidDreamer
+
+GitHub:
+
+ https://github.com/luciddreamer/LucidDreamer
+
+Hugging Face:
+
+ https://huggingface.co/ironjr/LucidDreamer
+
+
+157. RichDreamer
+
+GitHub:
+
+ https://github.com/Sheepol/MVDream
+
+Hugging Face:
+
+ https://huggingface.co/dylanebert/RichDreamer
+
+
+158. NeRFiller
+
+GitHub:
+
+ https://github.com/ethanweber/NeRFiller
+
+Hugging Face:
+
+ https://huggingface.co/dylanebert/NeRFiller
+
+
+159. 3D-LFM
+
+GitHub:
+
+ https://github.com/3D-LFM/3D-LFM
+
+Hugging Face:
+
+ https://huggingface.co/dylanebert/3dlfm
+
+
+160. Stable Zero123
+
+GitHub:
+
+ https://github.com/SUDO-AI-3D/zero123plus
+
+Hugging Face:
+
+ https://huggingface.co/stabilityai/stable-zero123
+
+
+161. Zero123-Plus
+
+GitHub:
+
+ https://github.com/SUDO-AI-3D/zero123plus
+
+Hugging Face:
+
+ https://huggingface.co/sudo-ai/zero123plus-v1.2
+
+
+162. Zero123-Pro
+
+GitHub:
+
+ https://github.com/SUDO-AI-3D/zero123plus
+
+Hugging Face:
+
+ https://huggingface.co/seungminh/zero123-pro_v1.0
+
+
+163. OpenLRM-Small
+
+GitHub:
+
+ https://github.com/3DTopia/OpenLRM
+
+Hugging Face:
+
+ https://huggingface.co/zxhezexin/openlrm-small-obj-1.0
+
+
+164. OpenLRM
+
+GitHub:
+
+ https://github.com/3DTopia/OpenLRM
+
+Hugging Face:
+
+ https://huggingface.co/3DTopia/OpenLRM
+
+
+165. CraftsMan
+
+GitHub:
+
+ https://github.com/wyysf/CraftsMan
+
+Hugging Face:
+
+ https://huggingface.co/craftsman3d/craftsman
+
+
+166. Michelangelo
+
+GitHub:
+
+ https://github.com/NeuralCarver/Michelangelo
+
+Hugging Face:
+
+ https://huggingface.co/Maikou/Michelangelo
+
+
+167. MeshGPT
+
+GitHub:
+
+ https://github.com/audi/MeshGPT
+
+Hugging Face:
+
+ https://huggingface.co/ChuangYi/MeshGPT
+
+
+168. MeshAnything V2
+
+GitHub:
+
+ https://github.com/buaacyw/MeshAnything
+
+Hugging Face:
+
+ https://huggingface.co/Yiwen-ntu/MeshAnythingV2
+
+
+169. MeshAnything
+
+GitHub:
+
+ https://github.com/buaacyw/MeshAnything
+
+Hugging Face:
+
+ https://huggingface.co/Yiwen-ntu/MeshAnything
+
+
+170. PartCrafter
+
+GitHub:
+
+ https://github.com/wgsxm/PartCrafter
+
+Hugging Face:
+
+ https://huggingface.co/wgsxm/PartCrafter
+
+
+171. CharacterGen
+
+GitHub:
+
+ https://github.com/HumanAIGC/CharacterGen
+
+Hugging Face:
+
+ https://huggingface.co/zjpshadow/CharacterGen
+
+
+172. LHM
+
+GitHub:
+
+ https://github.com/aigc3d/LHM
+
+Hugging Face:
+
+ https://huggingface.co/3DAIGC/LHM
+
+
+173. Miro
+
+GitHub:
+
+ https://github.com/IntimeAI/Miro
+
+Hugging Face:
+
+ https://huggingface.co/IntimeAI/Miro
+
+
+174. UltraShape
+
+GitHub:
+
+ https://github.com/city-super/Ultrashape
+
+Hugging Face:
+
+ https://huggingface.co/infinith/UltraShape
+
+
+175. MapAnything
+
+GitHub:
+
+ https://github.com/facebookresearch/map-anything
+
+Hugging Face:
+
+ https://huggingface.co/facebook/map-anything
+
+
+176. VGG-TTT
+
+GitHub:
+
+ https://github.com/NVlabs/vgg-ttt
+
+Hugging Face:
+
+ https://huggingface.co/nvidia/vgg-ttt
+
+
+177. GenXD
+
+GitHub:
+
+ https://github.com/YuyangZ/genxd
+
+Hugging Face:
+
+ https://huggingface.co/Yuyang-z/genxd
+
+
+178. vFusion3D
+
+GitHub:
+
+ https://github.com/facebookresearch/vfusion3d
+
+Hugging Face:
+
+ https://huggingface.co/facebook/vfusion3d
+
+
+179. DimensionX
+
+GitHub:
+
+ https://github.com/wenqsun/DimensionX
+
+Hugging Face:
+
+ https://huggingface.co/wenqsun/DimensionX
+
+
+180. LGM — Large Multi-View Gaussian Model
+
+GitHub:
+
+ https://github.com/3DTopia/LGM
+
+Hugging Face:
+
+ https://huggingface.co/ashawkey/LGM
+
+
+181. GaussianDreamer
+
+GitHub:
+
+ https://github.com/hustvl/GaussianDreamer
+
+Hugging Face:
+
+ https://huggingface.co/models?search=GaussianDreamer
+
+
+182. DreamGaussian
+
+GitHub:
+
+ https://github.com/dreamgaussian/dreamgaussian
+
+Hugging Face:
+
+ https://huggingface.co/models?search=DreamGaussian
+
+
+183. DreamGaussian4D
+
+GitHub:
+
+ https://github.com/jasongzy/DreamGaussian4D
+
+Hugging Face:
+
+ https://huggingface.co/models?search=DreamGaussian4D
+
+
+184. MVDream
+
+GitHub:
+
+ https://github.com/bytedance/MVDream
+
+Hugging Face:
+
+ https://huggingface.co/ashawkey/mvdream-sd2.1-diffusers
+
+
+185. Point-E
+
+GitHub:
+
+ https://github.com/openai/point-e
+
+Hugging Face:
+
+ https://huggingface.co/openai/point-e
+
+
+186. Shap-E
+
+GitHub:
+
+ https://github.com/openai/shap-e
+
+Hugging Face:
+
+ https://huggingface.co/openai/shap-e
+
+
+187. Text2Mesh
+
+GitHub:
+
+ https://github.com/threedle/text2mesh
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Text2Mesh
+
+
+188. DreamFusion
+
+GitHub:
+
+ https://github.com/ashawkey/stable-dreamfusion
+
+Hugging Face:
+
+ https://huggingface.co/models?search=DreamFusion
+
+
+189. Magic3D
+
+GitHub:
+
+ https://github.com/ashawkey/stable-dreamfusion
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Magic3D
+
+
+190. Instant-NGP
+
+GitHub:
+
+ https://github.com/NVlabs/instant-ngp
+
+Hugging Face:
+
+ https://huggingface.co/models?search=instant-ngp
+
+
+191. 3D Gaussian Splatting
+
+GitHub:
+
+ https://github.com/graphdeco-inria/gaussian-splatting
+
+Hugging Face:
+
+ https://huggingface.co/models?search=3D%20Gaussian%20Splatting
+
+
+192. NeuS
+
+GitHub:
+
+ https://github.com/Totoro97/NeuS
+
+Hugging Face:
+
+ https://huggingface.co/models?search=NeuS
+
+
+193. NeuS2
+
+GitHub:
+
+ https://github.com/Totoro97/NeuS
+
+Hugging Face:
+
+ https://huggingface.co/models?search=NeuS2
+
+
+194. COLMAP
+
+GitHub:
+
+ https://github.com/colmap/colmap
+
+Hugging Face:
+
+ https://huggingface.co/models?search=COLMAP
+
+
+195. NeRF-PyTorch
+
+GitHub:
+
+ https://github.com/yenchenlin/nerf-pytorch
+
+Hugging Face:
+
+ https://huggingface.co/models?search=NeRF
+
+
+196. LLaMA-Mesh Q4_K_M GGUF
+
+GitHub:
+
+ https://github.com/nv-tlabs/LLaMA-Mesh
+
+Hugging Face:
+
+ https://huggingface.co/bartowski/LLaMA-Mesh-GGUF
+
+
+197. LLaMA-Mesh MLX
+
+GitHub:
+
+ https://github.com/nv-tlabs/LLaMA-Mesh
+
+Hugging Face:
+
+ https://huggingface.co/alexgusevski/LLaMA-Mesh-mlx
+
+
+198. LLaMA-Mesh Q8 MLX
+
+GitHub:
+
+ https://github.com/nv-tlabs/LLaMA-Mesh
+
+Hugging Face:
+
+ https://huggingface.co/alexgusevski/LLaMA-Mesh-q8-mlx
+
+
+199. LLaMA-Mesh Q6 MLX
+
+GitHub:
+
+ https://github.com/nv-tlabs/LLaMA-Mesh
+
+Hugging Face:
+
+ https://huggingface.co/alexgusevski/LLaMA-Mesh-q6-mlx
+
+
+200. BlenderLLM GGUF
+
+GitHub:
+
+ https://github.com/ziqinye/BlenderLLM
+
+Hugging Face:
+
+ https://huggingface.co/hellork/BlenderLLM-IQ3_XXS-GGUF
+
+
+201. 3DGen
+
+GitHub:
+
+ https://github.com/3DTopia/3DGen
+
+Hugging Face:
+
+ https://huggingface.co/3DTopia
+
+
+202. 3DGen-Mesh
+
+GitHub:
+
+ https://github.com/3DTopia/3DGen
+
+Hugging Face:
+
+ https://huggingface.co/3DTopia
+
+
+203. 3DGen-Texture
+
+GitHub:
+
+ https://github.com/3DTopia/3DGen
+
+Hugging Face:
+
+ https://huggingface.co/3DTopia
+
+
+204. Hunyuan3D-Part
+
+GitHub:
+
+ https://github.com/Tencent-Hunyuan
+
+Hugging Face:
+
+ https://huggingface.co/tencent
+
+
+205. Hunyuan3D-DiT
+
+GitHub:
+
+ https://github.com/Tencent-Hunyuan/Hunyuan3D-2
+
+Hugging Face:
+
+ https://huggingface.co/tencent/Hunyuan3D-2
+
+
+206. Hunyuan3D-Paint
+
+GitHub:
+
+ https://github.com/Tencent-Hunyuan/Hunyuan3D-2
+
+Hugging Face:
+
+ https://huggingface.co/tencent/Hunyuan3D-2
+
+
+207. Hunyuan3D-Shape
+
+GitHub:
+
+ https://github.com/Tencent-Hunyuan/Hunyuan3D-2
+
+Hugging Face:
+
+ https://huggingface.co/tencent/Hunyuan3D-2
+
+
+208. TRELLIS-ImageLarge
+
+GitHub:
+
+ https://github.com/microsoft/TRELLIS
+
+Hugging Face:
+
+ https://huggingface.co/microsoft/TRELLIS-image-large
+
+
+209. TRELLIS-ImageLarge-GLB
+
+GitHub:
+
+ https://github.com/microsoft/TRELLIS
+
+Hugging Face:
+
+ https://huggingface.co/microsoft/TRELLIS-image-large
+
+
+210. TRELLIS-ImageLarge-500K
+
+GitHub:
+
+ https://github.com/microsoft/TRELLIS
+
+Hugging Face:
+
+ https://huggingface.co/microsoft/TRELLIS-image-large
+
+
+211. Stable Point-Aware 3D
+
+GitHub:
+
+ https://github.com/Stability-AI/stable-point-aware-3d
+
+Hugging Face:
+
+ https://huggingface.co/stabilityai/stable-point-aware-3d
+
+
+212. Stable Point-Aware 3D Large
+
+GitHub:
+
+ https://github.com/Stability-AI/stable-point-aware-3d
+
+Hugging Face:
+
+ https://huggingface.co/stabilityai/stable-point-aware-3d
+
+
+213. Stable Point-Aware 3D Base
+
+GitHub:
+
+ https://github.com/Stability-AI/stable-point-aware-3d
+
+Hugging Face:
+
+ https://huggingface.co/stabilityai/stable-point-aware-3d
+
+
+214. TripoSR
+
+GitHub:
+
+ https://github.com/VAST-AI-Research/TripoSR
+
+Hugging Face:
+
+ https://huggingface.co/stabilityai/TripoSR
+
+
+215. TripoSR-Official
+
+GitHub:
+
+ https://github.com/VAST-AI-Research/TripoSR
+
+Hugging Face:
+
+ https://huggingface.co/stabilityai/TripoSR
+
+
+216. TripoSR-Single-Image
+
+GitHub:
+
+ https://github.com/VAST-AI-Research/TripoSR
+
+Hugging Face:
+
+ https://huggingface.co/stabilityai/TripoSR
+
+
+217. InstantMesh
+
+GitHub:
+
+ https://github.com/TencentARC/InstantMesh
+
+Hugging Face:
+
+ https://huggingface.co/TencentARC/InstantMesh
+
+
+218. InstantMesh-Large
+
+GitHub:
+
+ https://github.com/TencentARC/InstantMesh
+
+Hugging Face:
+
+ https://huggingface.co/TencentARC/InstantMesh
+
+
+219. InstantMesh-Small
+
+GitHub:
+
+ https://github.com/TencentARC/InstantMesh
+
+Hugging Face:
+
+ https://huggingface.co/TencentARC/InstantMesh
+
+
+220. TripoSG
+
+GitHub:
+
+ https://github.com/VAST-AI-Research/TripoSG
+
+Hugging Face:
+
+ https://huggingface.co/VAST-AI/TripoSG
+
+
+221. TripoSG-XL
+
+GitHub:
+
+ https://github.com/VAST-AI-Research/TripoSG
+
+Hugging Face:
+
+ https://huggingface.co/VAST-AI/TripoSG
+
+
+222. TripoSG-Base
+
+GitHub:
+
+ https://github.com/VAST-AI-Research/TripoSG
+
+Hugging Face:
+
+ https://huggingface.co/VAST-AI/TripoSG
+
+
+223. CRM
+
+GitHub:
+
+ https://github.com/cccntu/CRM
+
+Hugging Face:
+
+ https://huggingface.co/ccrma/CRM
+
+
+224. CRM-HQ
+
+GitHub:
+
+ https://github.com/cccntu/CRM
+
+Hugging Face:
+
+ https://huggingface.co/ccrma/CRM
+
+
+225. Wonder3D
+
+GitHub:
+
+ https://github.com/xxlong0/Wonder3D
+
+Hugging Face:
+
+ https://huggingface.co/flamehaze/Wonder3D
+
+
+226. Wonder3D-MVDiffusion
+
+GitHub:
+
+ https://github.com/xxlong0/Wonder3D
+
+Hugging Face:
+
+ https://huggingface.co/flamehaze/Wonder3D
+
+
+227. One-2-3-45
+
+GitHub:
+
+ https://github.com/One-2-3-45/One-2-3-45
+
+Hugging Face:
+
+ https://huggingface.co/One-2-3-45
+
+
+228. One-2-3-45++
+
+GitHub:
+
+ https://github.com/One-2-3-45/One-2-3-45
+
+Hugging Face:
+
+ https://huggingface.co/One-2-3-45
+
+
+229. Zero123
+
+GitHub:
+
+ https://github.com/cvlab-columbia/zero123
+
+Hugging Face:
+
+ https://huggingface.co/cvlab/zero123
+
+
+230. Zero123-XL
+
+GitHub:
+
+ https://github.com/cvlab-columbia/zero123
+
+Hugging Face:
+
+ https://huggingface.co/cvlab/zero123
+
+
+231. Zero123-Plus
+
+GitHub:
+
+ https://github.com/SUDO-AI-3D/zero123plus
+
+Hugging Face:
+
+ https://huggingface.co/sudo-ai/zero123plus-v1.2
+
+
+232. Stable-Zero123
+
+GitHub:
+
+ https://github.com/SUDO-AI-3D/zero123plus
+
+Hugging Face:
+
+ https://huggingface.co/stabilityai/stable-zero123
+
+
+233. MVDream
+
+GitHub:
+
+ https://github.com/bytedance/MVDream
+
+Hugging Face:
+
+ https://huggingface.co/ashawkey/mvdream-sd2.1-diffusers
+
+
+234. ImageDream
+
+GitHub:
+
+ https://github.com/bytedance/ImageDream
+
+Hugging Face:
+
+ https://huggingface.co/Peng-Wang/ImageDream
+
+
+235. SyncDreamer
+
+GitHub:
+
+ https://github.com/liuyuan-pal/SyncDreamer
+
+Hugging Face:
+
+ https://huggingface.co/fffiloni/SyncDreamer
+
+
+236. LGM
+
+GitHub:
+
+ https://github.com/3DTopia/LGM
+
+Hugging Face:
+
+ https://huggingface.co/ashawkey/LGM
+
+
+237. LGM-Small
+
+GitHub:
+
+ https://github.com/3DTopia/LGM
+
+Hugging Face:
+
+ https://huggingface.co/ashawkey/LGM
+
+
+238. LGM-Large
+
+GitHub:
+
+ https://github.com/3DTopia/LGM
+
+Hugging Face:
+
+ https://huggingface.co/ashawkey/LGM
+
+
+239. GaussianDreamer
+
+GitHub:
+
+ https://github.com/hustvl/GaussianDreamer
+
+Hugging Face:
+
+ https://huggingface.co/models?search=GaussianDreamer
+
+
+240. GaussianDreamer-2D
+
+GitHub:
+
+ https://github.com/hustvl/GaussianDreamer
+
+Hugging Face:
+
+ https://huggingface.co/models?search=GaussianDreamer
+
+
+241. DreamGaussian
+
+GitHub:
+
+ https://github.com/dreamgaussian/dreamgaussian
+
+Hugging Face:
+
+ https://huggingface.co/models?search=DreamGaussian
+
+
+242. DreamGaussian4D
+
+GitHub:
+
+ https://github.com/jasongzy/DreamGaussian4D
+
+Hugging Face:
+
+ https://huggingface.co/models?search=DreamGaussian4D
+
+
+243. DreamGaussian4D-Human
+
+GitHub:
+
+ https://github.com/jasongzy/DreamGaussian4D
+
+Hugging Face:
+
+ https://huggingface.co/models?search=DreamGaussian4D
+
+
+244. DreamGaussian4D-Object
+
+GitHub:
+
+ https://github.com/jasongzy/DreamGaussian4D
+
+Hugging Face:
+
+ https://huggingface.co/models?search=DreamGaussian4D
+
+
+245. MeshAnything
+
+GitHub:
+
+ https://github.com/buaacyw/MeshAnything
+
+Hugging Face:
+
+ https://huggingface.co/Yiwen-ntu/MeshAnything
+
+
+246. MeshAnything-V2
+
+GitHub:
+
+ https://github.com/buaacyw/MeshAnything
+
+Hugging Face:
+
+ https://huggingface.co/Yiwen-ntu/MeshAnythingV2
+
+
+247. MeshAnything-V2-XL
+
+GitHub:
+
+ https://github.com/buaacyw/MeshAnything
+
+Hugging Face:
+
+ https://huggingface.co/Yiwen-ntu/MeshAnythingV2
+
+
+248. MeshGPT
+
+GitHub:
+
+ https://github.com/audi/MeshGPT
+
+Hugging Face:
+
+ https://huggingface.co/ChuangYi/MeshGPT
+
+
+249. PartCrafter
+
+GitHub:
+
+ https://github.com/wgsxm/PartCrafter
+
+Hugging Face:
+
+ https://huggingface.co/wgsxm/PartCrafter
+
+
+250. CharacterGen
+
+GitHub:
+
+ https://github.com/HumanAIGC/CharacterGen
+
+Hugging Face:
+
+ https://huggingface.co/zjpshadow/CharacterGen
+
+
+251. LHM
+
+GitHub:
+
+ https://github.com/aigc3d/LHM
+
+Hugging Face:
+
+ https://huggingface.co/3DAIGC/LHM
+
+
+252. Miro
+
+GitHub:
+
+ https://github.com/IntimeAI/Miro
+
+Hugging Face:
+
+ https://huggingface.co/IntimeAI/Miro
+
+
+253. UltraShape
+
+GitHub:
+
+ https://github.com/city-super/Ultrashape
+
+Hugging Face:
+
+ https://huggingface.co/infinith/UltraShape
+
+
+254. CraftsMan
+
+GitHub:
+
+ https://github.com/wyysf/CraftsMan
+
+Hugging Face:
+
+ https://huggingface.co/craftsman3d/craftsman
+
+
+255. Michelangelo
+
+GitHub:
+
+ https://github.com/NeuralCarver/Michelangelo
+
+Hugging Face:
+
+ https://huggingface.co/Maikou/Michelangelo
+
+
+256. GenXD
+
+GitHub:
+
+ https://github.com/YuyangZ/genxd
+
+Hugging Face:
+
+ https://huggingface.co/Yuyang-z/genxd
+
+
+257. vFusion3D
+
+GitHub:
+
+ https://github.com/facebookresearch/vfusion3d
+
+Hugging Face:
+
+ https://huggingface.co/facebook/vfusion3d
+
+
+258. MapAnything
+
+GitHub:
+
+ https://github.com/facebookresearch/map-anything
+
+Hugging Face:
+
+ https://huggingface.co/facebook/map-anything
+
+
+259. VGGT
+
+GitHub:
+
+ https://github.com/facebookresearch/vggt
+
+Hugging Face:
+
+ https://huggingface.co/facebook/VGGT-1B
+
+
+260. Fast3R
+
+GitHub:
+
+ https://github.com/facebookresearch/fast3r
+
+Hugging Face:
+
+ https://huggingface.co/jedyang97/Fast3R_ViT_Large_512
+
+
+261. SLAM3R
+
+GitHub:
+
+ https://github.com/PKU-VCL-3DV/SLAM3R
+
+Hugging Face:
+
+ https://huggingface.co/siyan824/slam3r_i2p
+
+
+262. MonST3R
+
+GitHub:
+
+ https://github.com/yangyucheng000/MonST3R
+
+Hugging Face:
+
+ https://huggingface.co/Junyi42/MonST3R_PO-TA-S-W_ViTLarge_BaseDecoder_512_dpt
+
+
+263. Pi3
+
+GitHub:
+
+ https://github.com/yyfz233/Pi3
+
+Hugging Face:
+
+ https://huggingface.co/yyfz233/Pi3
+
+
+264. Sharp
+
+GitHub:
+
+ https://github.com/apple/ml-sharp
+
+Hugging Face:
+
+ https://huggingface.co/apple/Sharp
+
+
+265. ReLi3D
+
+GitHub:
+
+ https://github.com/Stability-AI/ReLi3D
+
+Hugging Face:
+
+ https://huggingface.co/StabilityLabs/ReLi3D
+
+
+266. InSpace
+
+GitHub:
+
+ https://github.com/GwanHyeong/InSpace
+
+Hugging Face:
+
+ https://huggingface.co/GwanHyeong/InSpace
+
+
+267. SceneDreamer
+
+GitHub:
+
+ https://github.com/FrozenBurning/SceneDreamer
+
+Hugging Face:
+
+ https://huggingface.co/FrozenBurning/SceneDreamer
+
+
+268. DimensionX
+
+GitHub:
+
+ https://github.com/wenqsun/DimensionX
+
+Hugging Face:
+
+ https://huggingface.co/wenqsun/DimensionX
+
+
+269. HoloDiffusion
+
+GitHub:
+
+ https://github.com/facebookresearch/holo_diffusion
+
+Hugging Face:
+
+ https://huggingface.co/models?search=HoloDiffusion
+
+
+270. NeRF
+
+GitHub:
+
+ https://github.com/yenchenlin/nerf-pytorch
+
+Hugging Face:
+
+ https://huggingface.co/models?search=NeRF
+
+
+271. Instant-NGP
+
+GitHub:
+
+ https://github.com/NVlabs/instant-ngp
+
+Hugging Face:
+
+ https://huggingface.co/models?search=instant-ngp
+
+
+272. NeuS
+
+GitHub:
+
+ https://github.com/Totoro97/NeuS
+
+Hugging Face:
+
+ https://huggingface.co/models?search=NeuS
+
+
+273. NeuS2
+
+GitHub:
+
+ https://github.com/Totoro97/NeuS
+
+Hugging Face:
+
+ https://huggingface.co/models?search=NeuS2
+
+
+274. COLMAP
+
+GitHub:
+
+ https://github.com/colmap/colmap
+
+Hugging Face:
+
+ https://huggingface.co/models?search=COLMAP
+
+
+275. 3D Gaussian Splatting
+
+GitHub:
+
+ https://github.com/graphdeco-inria/gaussian-splatting
+
+Hugging Face:
+
+ https://huggingface.co/models?search=3D%20Gaussian%20Splatting
+
+
+276. MeshFormer
+
+GitHub:
+
+ https://github.com/meshformer/meshformer
+
+Hugging Face:
+
+ https://huggingface.co/models?search=MeshFormer
+
+
+277. 3DShape2VecSet
+
+GitHub:
+
+ https://github.com/1zb/3DShape2VecSet
+
+Hugging Face:
+
+ https://huggingface.co/models?search=3DShape2VecSet
+
+
+278. ShapeFormer
+
+GitHub:
+
+ https://github.com/QiujieDong/ShapeFormer
+
+Hugging Face:
+
+ https://huggingface.co/models?search=ShapeFormer
+
+
+279. PointFlow
+
+GitHub:
+
+ https://github.com/stevenygd/PointFlow
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PointFlow
+
+
+280. PointFlow-Objaverse
+
+GitHub:
+
+ https://github.com/stevenygd/PointFlow
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PointFlow
+
+
+281. Point-E
+
+GitHub:
+
+ https://github.com/openai/point-e
+
+Hugging Face:
+
+ https://huggingface.co/openai/point-e
+
+
+282. Shap-E
+
+GitHub:
+
+ https://github.com/openai/shap-e
+
+Hugging Face:
+
+ https://huggingface.co/openai/shap-e
+
+
+283. Text2Mesh
+
+GitHub:
+
+ https://github.com/threedle/text2mesh
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Text2Mesh
+
+
+284. DreamFusion
+
+GitHub:
+
+ https://github.com/ashawkey/stable-dreamfusion
+
+Hugging Face:
+
+ https://huggingface.co/models?search=DreamFusion
+
+
+285. Magic3D
+
+GitHub:
+
+ https://github.com/ashawkey/stable-dreamfusion
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Magic3D
+
+
+286. Fantasia3D
+
+GitHub:
+
+ https://github.com/Gorilla-Lab-SCUT/Fantasia3D
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Fantasia3D
+
+
+287. ProlificDreamer
+
+GitHub:
+
+ https://github.com/thu-ml/prolificdreamer
+
+Hugging Face:
+
+ https://huggingface.co/models?search=ProlificDreamer
+
+
+288. DreamCraft3D
+
+GitHub:
+
+ https://github.com/deepseek-ai/DreamCraft3D
+
+Hugging Face:
+
+ https://huggingface.co/models?search=DreamCraft3D
+
+
+289. DreamTime
+
+GitHub:
+
+ https://github.com/ML-GSAI/DreamTime
+
+Hugging Face:
+
+ https://huggingface.co/models?search=DreamTime
+
+
+290. Latent-NeRF
+
+GitHub:
+
+ https://github.com/eladrich/latent-nerf
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Latent-NeRF
+
+
+291. Magic123
+
+GitHub:
+
+ https://github.com/guochengqian/Magic123
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Magic123
+
+
+292. RealFusion
+
+GitHub:
+
+ https://github.com/lukemelas/realfusion
+
+Hugging Face:
+
+ https://huggingface.co/models?search=RealFusion
+
+
+293. ZeroNVS
+
+GitHub:
+
+ https://github.com/primecai/ZeroNVS
+
+Hugging Face:
+
+ https://huggingface.co/models?search=ZeroNVS
+
+
+294. Consistent123
+
+GitHub:
+
+ https://github.com/LIU-yifang/Consistent123
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Consistent123
+
+
+295. ViewFusion
+
+GitHub:
+
+ https://github.com/facebookresearch/ViewFusion
+
+Hugging Face:
+
+ https://huggingface.co/models?search=ViewFusion
+
+
+296. SyncDreamer++
+
+GitHub:
+
+ https://github.com/liuyuan-pal/SyncDreamer
+
+Hugging Face:
+
+ https://huggingface.co/models?search=SyncDreamer
+
+
+297. Wonder3D++
+
+GitHub:
+
+ https://github.com/xxlong0/Wonder3D
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Wonder3D
+
+
+298. Instant3D
+
+GitHub:
+
+ https://github.com/TencentARC/Instant3D
+
+Hugging Face:
+
+ https://huggingface.co/TencentARC/Instant3D
+
+
+299. OpenLRM
+
+GitHub:
+
+ https://github.com/3DTopia/OpenLRM
+
+Hugging Face:
+
+ https://huggingface.co/models?search=OpenLRM
+
+
+300. LRM — Large Reconstruction Model
+
+GitHub:
+
+ https://github.com/3DTopia/OpenLRM
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Large%20Reconstruction%20Model
+
+
+301. LRM-Objaverse
+
+GitHub:
+
+ https://github.com/3DTopia/OpenLRM
+
+Hugging Face:
+
+ https://huggingface.co/models?search=LRM%20Objaverse
+
+
+302. Instant-NVR
+
+GitHub:
+
+ https://github.com/3DTopia/Instant-NVR
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Instant-NVR
+
+
+303. One-2-3-45++
+
+GitHub:
+
+ https://github.com/One-2-3-45/One-2-3-45
+
+Hugging Face:
+
+ https://huggingface.co/models?search=One-2-3-45
+
+
+304. SparseFusion
+
+GitHub:
+
+ https://github.com/zhizdev/SparseFusion
+
+Hugging Face:
+
+ https://huggingface.co/models?search=SparseFusion
+
+
+305. SparseNeuS
+
+GitHub:
+
+ https://github.com/Totoro97/SparseNeuS
+
+Hugging Face:
+
+ https://huggingface.co/models?search=SparseNeuS
+
+
+306. RegNeRF
+
+GitHub:
+
+ https://github.com/ash/regnerf
+
+Hugging Face:
+
+ https://huggingface.co/models?search=RegNeRF
+
+
+307. DietNeRF
+
+GitHub:
+
+ https://github.com/DveloperY0115/DietNeRF
+
+Hugging Face:
+
+ https://huggingface.co/models?search=DietNeRF
+
+
+308. Mip-NeRF 360
+
+GitHub:
+
+ https://github.com/google-research/multinerf
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Mip-NeRF%20360
+
+
+309. Mip-NeRF
+
+GitHub:
+
+ https://github.com/google/mipnerf
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Mip-NeRF
+
+
+310. NeRF-W
+
+GitHub:
+
+ https://github.com/giodrago/NeRF-W
+
+Hugging Face:
+
+ https://huggingface.co/models?search=NeRF-W
+
+
+311. Mega-NeRF
+
+GitHub:
+
+ https://github.com/zirui-ray-liu/megane
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Mega-NeRF
+
+
+312. Block-NeRF
+
+GitHub:
+
+ https://github.com/wayveai/Block-NeRF
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Block-NeRF
+
+
+313. Nerfacto
+
+GitHub:
+
+ https://github.com/nerfstudio-project/nerfstudio
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Nerfacto
+
+
+314. Instant-NGP NeRF
+
+GitHub:
+
+ https://github.com/NVlabs/instant-ngp
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Instant-NGP
+
+
+315. Mip-Splatting
+
+GitHub:
+
+ https://github.com/autonomousvision/mip-splatting
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Mip-Splatting
+
+
+316. Scaffold-GS
+
+GitHub:
+
+ https://github.com/city-super/Scaffold-GS
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Scaffold-GS
+
+
+317. Octree-GS
+
+GitHub:
+
+ https://github.com/city-super/Octree-GS
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Octree-GS
+
+
+318. SuGaR
+
+GitHub:
+
+ https://github.com/Anttwo/SuGaR
+
+Hugging Face:
+
+ https://huggingface.co/models?search=SuGaR
+
+
+319. GaussianPro
+
+GitHub:
+
+ https://github.com/graphdeco-inria/gaussian-splatting
+
+Hugging Face:
+
+ https://huggingface.co/models?search=GaussianPro
+
+
+320. GaussianEditor
+
+GitHub:
+
+ https://github.com/buaacyw/GaussianEditor
+
+Hugging Face:
+
+ https://huggingface.co/models?search=GaussianEditor
+
+
+321. GaussianEditor-2
+
+GitHub:
+
+ https://github.com/buaacyw/GaussianEditor
+
+Hugging Face:
+
+ https://huggingface.co/models?search=GaussianEditor
+
+
+322. GaussianEditor++
+
+GitHub:
+
+ https://github.com/buaacyw/GaussianEditor
+
+Hugging Face:
+
+ https://huggingface.co/models?search=GaussianEditor
+
+
+323. GaussianDreamer
+
+GitHub:
+
+ https://github.com/hustvl/GaussianDreamer
+
+Hugging Face:
+
+ https://huggingface.co/models?search=GaussianDreamer
+
+
+324. DreamGaussian
+
+GitHub:
+
+ https://github.com/dreamgaussian/dreamgaussian
+
+Hugging Face:
+
+ https://huggingface.co/models?search=DreamGaussian
+
+
+325. Gamba
+
+GitHub:
+
+ https://github.com/apple/ml-gamba
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Gamba
+
+
+326. Gamba3D
+
+GitHub:
+
+ https://github.com/apple/ml-gamba
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Gamba3D
+
+
+327. PointDreamer
+
+GitHub:
+
+ https://github.com/RunpeiDong/PointDreamer
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PointDreamer
+
+
+328. PointDreamer++
+
+GitHub:
+
+ https://github.com/RunpeiDong/PointDreamer
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PointDreamer
+
+
+329. PointCloud-XL
+
+GitHub:
+
+ https://github.com/RunpeiDong/PointDreamer
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PointCloud-XL
+
+
+330. Point2Mesh
+
+GitHub:
+
+ https://github.com/ranahanocka/point2mesh
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Point2Mesh
+
+
+331. AtlasNet
+
+GitHub:
+
+ https://github.com/ThibaultGROUEIX/AtlasNet
+
+Hugging Face:
+
+ https://huggingface.co/models?search=AtlasNet
+
+
+332. AtlasNetV2
+
+GitHub:
+
+ https://github.com/TheoK1/AtlasNetV2
+
+Hugging Face:
+
+ https://huggingface.co/models?search=AtlasNetV2
+
+
+333. Occupancy Networks
+
+GitHub:
+
+ https://github.com/autonomousvision/occupancy_networks
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Occupancy%20Networks
+
+
+334. ConvONet
+
+GitHub:
+
+ https://github.com/autonomousvision/convolutional_occupancy_networks
+
+Hugging Face:
+
+ https://huggingface.co/models?search=ConvONet
+
+
+335. IF-Net
+
+GitHub:
+
+ https://github.com/jchibane/if-net
+
+Hugging Face:
+
+ https://huggingface.co/models?search=IF-Net
+
+
+336. PIFu
+
+GitHub:
+
+ https://github.com/shunsukesaito/PIFu
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PIFu
+
+
+337. PIFuHD
+
+GitHub:
+
+ https://github.com/facebookresearch/pifuhd
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PIFuHD
+
+
+338. ICON
+
+GitHub:
+
+ https://github.com/YuliangXiu/ICON
+
+Hugging Face:
+
+ https://huggingface.co/models?search=ICON%203D%20human
+
+
+339. ECON
+
+GitHub:
+
+ https://github.com/YuliangXiu/ECON
+
+Hugging Face:
+
+ https://huggingface.co/models?search=ECON
+
+
+340. ECON-PIFu
+
+GitHub:
+
+ https://github.com/YuliangXiu/ECON
+
+Hugging Face:
+
+ https://huggingface.co/models?search=ECON
+
+
+341. ARCH
+
+GitHub:
+
+ https://github.com/zhengyuez/ARCH
+
+Hugging Face:
+
+ https://huggingface.co/models?search=ARCH%203D%20human
+
+
+342. ARCH++
+
+GitHub:
+
+ https://github.com/zhengyuez/ARCH
+
+Hugging Face:
+
+ https://huggingface.co/models?search=ARCH%2B%2B
+
+
+343. ECON-Body
+
+GitHub:
+
+ https://github.com/YuliangXiu/ECON
+
+Hugging Face:
+
+ https://huggingface.co/models?search=ECON%20Body
+
+
+344. THuman
+
+GitHub:
+
+ https://github.com/ytrock/THuman
+
+Hugging Face:
+
+ https://huggingface.co/models?search=THuman
+
+
+345. ICON-Human
+
+GitHub:
+
+ https://github.com/YuliangXiu/ICON
+
+Hugging Face:
+
+ https://huggingface.co/models?search=ICON%20Human
+
+
+346. SMPLify-X
+
+GitHub:
+
+ https://github.com/vchoutas/smplify-x
+
+Hugging Face:
+
+ https://huggingface.co/models?search=SMPLify-X
+
+
+347. PyMAF
+
+GitHub:
+
+ https://github.com/HongwenZhang/PyMAF
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PyMAF
+
+
+348. PyMAF-X
+
+GitHub:
+
+ https://github.com/HongwenZhang/PyMAF-X
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PyMAF-X
+
+
+349. ROMP
+
+GitHub:
+
+ https://github.com/Arthur151/ROMP
+
+Hugging Face:
+
+ https://huggingface.co/models?search=ROMP
+
+
+350. BEV
+
+GitHub:
+
+ https://github.com/Arthur151/ROMP
+
+Hugging Face:
+
+ https://huggingface.co/models?search=BEV%203D%20human
+
+
+351. ECON
+
+GitHub:
+
+ https://github.com/YuliangXiu/ECON
+
+Hugging Face:
+
+ https://huggingface.co/models?search=ECON
+
+
+352. PIFuHD
+
+GitHub:
+
+ https://github.com/facebookresearch/pifuhd
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PIFuHD
+
+
+353. PIFu
+
+GitHub:
+
+ https://github.com/shunsukesaito/PIFu
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PIFu
+
+
+354. ICON
+
+GitHub:
+
+ https://github.com/YuliangXiu/ICON
+
+Hugging Face:
+
+ https://huggingface.co/models?search=ICON
+
+
+355. ARCH
+
+GitHub:
+
+ https://github.com/zhengyuez/ARCH
+
+Hugging Face:
+
+ https://huggingface.co/models?search=ARCH
+
+
+356. ARCH++
+
+GitHub:
+
+ https://github.com/zhengyuez/ARCH
+
+Hugging Face:
+
+ https://huggingface.co/models?search=ARCH%2B%2B
+
+
+357. METRO
+
+GitHub:
+
+ https://github.com/microsoft/MeshTransformer
+
+Hugging Face:
+
+ https://huggingface.co/models?search=METRO%203D%20human
+
+
+358. METRO-Human
+
+GitHub:
+
+ https://github.com/microsoft/MeshTransformer
+
+Hugging Face:
+
+ https://huggingface.co/models?search=METRO
+
+
+359. GraphCMR
+
+GitHub:
+
+ https://github.com/nkolot/GraphCMR
+
+Hugging Face:
+
+ https://huggingface.co/models?search=GraphCMR
+
+
+360. SPIN
+
+GitHub:
+
+ https://github.com/nkolot/SPIN
+
+Hugging Face:
+
+ https://huggingface.co/models?search=SPIN%203D%20human
+
+
+361. HMR 2.0
+
+GitHub:
+
+ https://github.com/shubham-goel/4D-Humans
+
+Hugging Face:
+
+ https://huggingface.co/shubham-goel/4D-Humans
+
+
+362. 4D-Humans
+
+GitHub:
+
+ https://github.com/shubham-goel/4D-Humans
+
+Hugging Face:
+
+ https://huggingface.co/shubham-goel/4D-Humans
+
+
+363. 4DHumans-HMR2
+
+GitHub:
+
+ https://github.com/shubham-goel/4D-Humans
+
+Hugging Face:
+
+ https://huggingface.co/shubham-goel/4D-Humans
+
+
+364. VIBE
+
+GitHub:
+
+ https://github.com/mkocabas/VIBE
+
+Hugging Face:
+
+ https://huggingface.co/models?search=VIBE%203D%20human
+
+
+365. MEVA
+
+GitHub:
+
+ https://github.com/ZheC/Realtime_Multi-Person_3D_Pose_Estimation
+
+Hugging Face:
+
+ https://huggingface.co/models?search=MEVA%203D
+
+
+366. ROMP
+
+GitHub:
+
+ https://github.com/Arthur151/ROMP
+
+Hugging Face:
+
+ https://huggingface.co/models?search=ROMP
+
+
+367. BEV
+
+GitHub:
+
+ https://github.com/Arthur151/ROMP
+
+Hugging Face:
+
+ https://huggingface.co/models?search=BEV%203D
+
+
+368. CLIFF
+
+GitHub:
+
+ https://github.com/Swiminn/CLIFF
+
+Hugging Face:
+
+ https://huggingface.co/models?search=CLIFF%203D%20human
+
+
+369. HybrIK
+
+GitHub:
+
+ https://github.com/jeffffffli/HybrIK
+
+Hugging Face:
+
+ https://huggingface.co/models?search=HybrIK
+
+
+370. HybrIK-X
+
+GitHub:
+
+ https://github.com/jeffffffli/HybrIK
+
+Hugging Face:
+
+ https://huggingface.co/models?search=HybrIK-X
+
+
+371. OSX
+
+GitHub:
+
+ https://github.com/IDEA-Research/OSX
+
+Hugging Face:
+
+ https://huggingface.co/models?search=OSX%203D%20human
+
+
+372. Hand4Whole
+
+GitHub:
+
+ https://github.com/mks0601/Hand4Whole_RELEASE
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Hand4Whole
+
+
+373. HandOccNet
+
+GitHub:
+
+ https://github.com/zc-alexfan/Hand4Whole
+
+Hugging Face:
+
+ https://huggingface.co/models?search=HandOccNet
+
+
+374. FrankMocap
+
+GitHub:
+
+ https://github.com/facebookresearch/frankmocap
+
+Hugging Face:
+
+ https://huggingface.co/models?search=FrankMocap
+
+
+375. PIXIE
+
+GitHub:
+
+ https://github.com/YadiraF/PIXIE
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PIXIE%203D
+
+
+376. DECA
+
+GitHub:
+
+ https://github.com/yfeng95/DECA
+
+Hugging Face:
+
+ https://huggingface.co/models?search=DECA%203D%20face
+
+
+377. EMOCA
+
+GitHub:
+
+ https://github.com/radekd91/emoca
+
+Hugging Face:
+
+ https://huggingface.co/models?search=EMOCA
+
+
+378. FaceVerse
+
+GitHub:
+
+ https://github.com/LizhenWangT/FaceVerse
+
+Hugging Face:
+
+ https://huggingface.co/models?search=FaceVerse
+
+
+379. 3DDFA-V2
+
+GitHub:
+
+ https://github.com/cleardusk/3DDFA_V2
+
+Hugging Face:
+
+ https://huggingface.co/models?search=3DDFA-V2
+
+
+380. PRNet
+
+GitHub:
+
+ https://github.com/YadiraF/PRNet
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PRNet%203D%20face
+
+
+381. 3DDFA
+
+GitHub:
+
+ https://github.com/cleardusk/3DDFA
+
+Hugging Face:
+
+ https://huggingface.co/models?search=3DDFA
+
+
+382. MICA
+
+GitHub:
+
+ https://github.com/Zielon/MICA
+
+Hugging Face:
+
+ https://huggingface.co/models?search=MICA%203D%20face
+
+
+383. EMOCA v2
+
+GitHub:
+
+ https://github.com/radekd91/emoca
+
+Hugging Face:
+
+ https://huggingface.co/models?search=EMOCA%20v2
+
+
+384. Face2Face
+
+GitHub:
+
+ https://github.com/philgras/Face2Face
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Face2Face%203D
+
+
+385. DECA Detail
+
+GitHub:
+
+ https://github.com/yfeng95/DECA
+
+Hugging Face:
+
+ https://huggingface.co/models?search=DECA
+
+
+386. FLAME
+
+GitHub:
+
+ https://github.com/Rubikplayer/flame-head
+
+Hugging Face:
+
+ https://huggingface.co/models?search=FLAME%203D%20face
+
+
+387. MICA-UV
+
+GitHub:
+
+ https://github.com/Zielon/MICA
+
+Hugging Face:
+
+ https://huggingface.co/models?search=MICA
+
+
+388. FaceVerse++
+
+GitHub:
+
+ https://github.com/LizhenWangT/FaceVerse
+
+Hugging Face:
+
+ https://huggingface.co/models?search=FaceVerse
+
+
+389. SDFace
+
+GitHub:
+
+ https://github.com/zhengyuf/SDFace
+
+Hugging Face:
+
+ https://huggingface.co/models?search=SDFace
+
+
+390. 3D-Face Reconstruction
+
+GitHub:
+
+ https://github.com/cleardusk/3DDFA_V2
+
+Hugging Face:
+
+ https://huggingface.co/models?search=3D%20Face%20Reconstruction
+
+
+391. InstantAvatar
+
+GitHub:
+
+ https://github.com/tijiang13/InstantAvatar
+
+Hugging Face:
+
+ https://huggingface.co/models?search=InstantAvatar
+
+
+392. GaussianAvatar
+
+GitHub:
+
+ https://github.com/aipixel/GaussianAvatar
+
+Hugging Face:
+
+ https://huggingface.co/models?search=GaussianAvatar
+
+
+393. GAvatar
+
+GitHub:
+
+ https://github.com/mks0601/GAvatar
+
+Hugging Face:
+
+ https://huggingface.co/models?search=GAvatar
+
+
+394. HumanGaussian
+
+GitHub:
+
+ https://github.com/skhu101/HumanGaussian
+
+Hugging Face:
+
+ https://huggingface.co/models?search=HumanGaussian
+
+
+395. HumanGaussian-SLAM
+
+GitHub:
+
+ https://github.com/skhu101/HumanGaussian
+
+Hugging Face:
+
+ https://huggingface.co/models?search=HumanGaussian
+
+
+396. Animatable Gaussians
+
+GitHub:
+
+ https://github.com/lizhe00/AnimatableGaussians
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Animatable%20Gaussians
+
+
+397. GaussianAvatar
+
+GitHub:
+
+ https://github.com/aipixel/GaussianAvatar
+
+Hugging Face:
+
+ https://huggingface.co/models?search=GaussianAvatar
+
+
+398. GaussianAvatars
+
+GitHub:
+
+ https://github.com/ShenhanQian/GaussianAvatars
+
+Hugging Face:
+
+ https://huggingface.co/models?search=GaussianAvatars
+
+
+399. SplattingAvatar
+
+GitHub:
+
+ https://github.com/initialneil/SplattingAvatar
+
+Hugging Face:
+
+ https://huggingface.co/models?search=SplattingAvatar
+
+
+400. SplattingAvatar++
+
+GitHub:
+
+ https://github.com/initialneil/SplattingAvatar
+
+Hugging Face:
+
+ https://huggingface.co/models?search=SplattingAvatar
+
+
+401. Animatable 3D Gaussians
+
+GitHub:
+
+ https://github.com/ingra14m/animatable-3d-gaussians
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Animatable%203D%20Gaussians
+
+
+402. GauHuman
+
+GitHub:
+
+ https://github.com/skhu101/GauHuman
+
+Hugging Face:
+
+ https://huggingface.co/models?search=GauHuman
+
+
+403. HumanNeRF
+
+GitHub:
+
+ https://github.com/chungyiweng/humannerf
+
+Hugging Face:
+
+ https://huggingface.co/models?search=HumanNeRF
+
+
+404. NeuralBody
+
+GitHub:
+
+ https://github.com/zju3dv/neuralbody
+
+Hugging Face:
+
+ https://huggingface.co/models?search=NeuralBody
+
+
+405. Anim-NeRF
+
+GitHub:
+
+ https://github.com/youngji/anim-nerf
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Anim-NeRF
+
+
+406. Instant-NVR
+
+GitHub:
+
+ https://github.com/3DTopia/Instant-NVR
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Instant-NVR
+
+
+407. Neuralangelo
+
+GitHub:
+
+ https://github.com/NVlabs/neuralangelo
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Neuralangelo
+
+
+408. NeuS2
+
+GitHub:
+
+ https://github.com/Totoro97/NeuS
+
+Hugging Face:
+
+ https://huggingface.co/models?search=NeuS2
+
+
+409. VolSDF
+
+GitHub:
+
+ https://github.com/lioryariv/volsdf
+
+Hugging Face:
+
+ https://huggingface.co/models?search=VolSDF
+
+
+410. NeuS
+
+GitHub:
+
+ https://github.com/Totoro97/NeuS
+
+Hugging Face:
+
+ https://huggingface.co/models?search=NeuS
+
+
+411. NeuS-Facto
+
+GitHub:
+
+ https://github.com/nerfstudio-project/nerfstudio
+
+Hugging Face:
+
+ https://huggingface.co/models?search=NeuS-Facto
+
+
+412. MonoSDF
+
+GitHub:
+
+ https://github.com/autonomousvision/monosdf
+
+Hugging Face:
+
+ https://huggingface.co/models?search=MonoSDF
+
+
+413. NeAT
+
+GitHub:
+
+ https://github.com/merlresearch/NeAT
+
+Hugging Face:
+
+ https://huggingface.co/models?search=NeAT%203D
+
+
+414. NeuralRecon
+
+GitHub:
+
+ https://github.com/zju3dv/NeuralRecon
+
+Hugging Face:
+
+ https://huggingface.co/models?search=NeuralRecon
+
+
+415. Atlas
+
+GitHub:
+
+ https://github.com/nihalsid/atlas
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Atlas%203D%20reconstruction
+
+
+416. MVSNet
+
+GitHub:
+
+ https://github.com/YoYo000/MVSNet
+
+Hugging Face:
+
+ https://huggingface.co/models?search=MVSNet
+
+
+417. PatchmatchNet
+
+GitHub:
+
+ https://github.com/FangjinhuaWang/PatchmatchNet
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PatchmatchNet
+
+
+418. CasMVSNet
+
+GitHub:
+
+ https://github.com/alibaba/CasMVSNet
+
+Hugging Face:
+
+ https://huggingface.co/models?search=CasMVSNet
+
+
+419. TransMVSNet
+
+GitHub:
+
+ https://github.com/MegviiRobot/TransMVSNet
+
+Hugging Face:
+
+ https://huggingface.co/models?search=TransMVSNet
+
+
+420. GeoMVSNet
+
+GitHub:
+
+ https://github.com/pengHTYX/GeoMVSNet
+
+Hugging Face:
+
+ https://huggingface.co/models?search=GeoMVSNet
+
+
+421. MVSFormer
+
+GitHub:
+
+ https://github.com/xy-guo/MVSFormer
+
+Hugging Face:
+
+ https://huggingface.co/models?search=MVSFormer
+
+
+422. IterMVS
+
+GitHub:
+
+ https://github.com/FangjinhuaWang/IterMVS
+
+Hugging Face:
+
+ https://huggingface.co/models?search=IterMVS
+
+
+423. UCSNet
+
+GitHub:
+
+ https://github.com/touristChn/UCSNet
+
+Hugging Face:
+
+ https://huggingface.co/models?search=UCSNet
+
+
+424. AA-RMVSNet
+
+GitHub:
+
+ https://github.com/Geo-Tell/AA-RMVSNet
+
+Hugging Face:
+
+ https://huggingface.co/models?search=AA-RMVSNet
+
+
+425. PointMVSNet
+
+GitHub:
+
+ https://github.com/FangjinhuaWang/PointMVSNet
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PointMVSNet
+
+
+426. P-MVSNet
+
+GitHub:
+
+ https://github.com/FangjinhuaWang/P-MVSNet
+
+Hugging Face:
+
+ https://huggingface.co/models?search=P-MVSNet
+
+
+427. R-MVSNet
+
+GitHub:
+
+ https://github.com/YoYo000/MVSNet
+
+Hugging Face:
+
+ https://huggingface.co/models?search=R-MVSNet
+
+
+428. DeepMVS
+
+GitHub:
+
+ https://github.com/phuang17/DeepMVS
+
+Hugging Face:
+
+ https://huggingface.co/models?search=DeepMVS
+
+
+429. SurfaceNet
+
+GitHub:
+
+ https://github.com/GhiXu/SurfaceNet
+
+Hugging Face:
+
+ https://huggingface.co/models?search=SurfaceNet
+
+
+430. AtlasNet
+
+GitHub:
+
+ https://github.com/ThibaultGROUEIX/AtlasNet
+
+Hugging Face:
+
+ https://huggingface.co/models?search=AtlasNet
+
+
+431. AtlasNetV2
+
+GitHub:
+
+ https://github.com/TheoK1/AtlasNetV2
+
+Hugging Face:
+
+ https://huggingface.co/models?search=AtlasNetV2
+
+
+432. DeepSDF
+
+GitHub:
+
+ https://github.com/facebookresearch/DeepSDF
+
+Hugging Face:
+
+ https://huggingface.co/models?search=DeepSDF
+
+
+433. Occupancy Networks
+
+GitHub:
+
+ https://github.com/autonomousvision/occupancy_networks
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Occupancy%20Networks
+
+
+434. Convolutional Occupancy Networks
+
+GitHub:
+
+ https://github.com/autonomousvision/convolutional_occupancy_networks
+
+Hugging Face:
+
+ https://huggingface.co/models?search=ConvONet
+
+
+435. IF-Net
+
+GitHub:
+
+ https://github.com/jchibane/if-net
+
+Hugging Face:
+
+ https://huggingface.co/models?search=IF-Net
+
+
+436. 3D-R2N2
+
+GitHub:
+
+ https://github.com/chrischoy/3D-R2N2
+
+Hugging Face:
+
+ https://huggingface.co/models?search=3D-R2N2
+
+
+437. Pix2Vox
+
+GitHub:
+
+ https://github.com/hzxie/Pix2Vox
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Pix2Vox
+
+
+438. Pix2Vox++
+
+GitHub:
+
+ https://github.com/hzxie/Pix2Vox
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Pix2Vox%2B%2B
+
+
+439. GRNet
+
+GitHub:
+
+ https://github.com/hzxie/GRNet
+
+Hugging Face:
+
+ https://huggingface.co/models?search=GRNet%203D
+
+
+440. ShapeHD
+
+GitHub:
+
+ https://github.com/hzxie/ShapeHD
+
+Hugging Face:
+
+ https://huggingface.co/models?search=ShapeHD
+
+
+441. 3D-RETR
+
+GitHub:
+
+ https://github.com/chrischoy/3D-R2N2
+
+Hugging Face:
+
+ https://huggingface.co/models?search=3D-RETR
+
+
+442. PointNet
+
+GitHub:
+
+ https://github.com/charlesq34/pointnet
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PointNet
+
+
+443. PointNet++
+
+GitHub:
+
+ https://github.com/charlesq34/pointnet2
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PointNet%2B%2B
+
+
+444. DGCNN
+
+GitHub:
+
+ https://github.com/WangYueFt/dgcnn
+
+Hugging Face:
+
+ https://huggingface.co/models?search=DGCNN
+
+
+445. PointCNN
+
+GitHub:
+
+ https://github.com/yangyanli/PointCNN
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PointCNN
+
+
+446. PointTransformer
+
+GitHub:
+
+ https://github.com/POSTECH-CVLab/point-transformer
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PointTransformer
+
+
+447. PointTransformerV2
+
+GitHub:
+
+ https://github.com/Gofinge/PointTransformerV2
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PointTransformerV2
+
+
+448. PointTransformerV3
+
+GitHub:
+
+ https://github.com/Pointcept/PointTransformerV3
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PointTransformerV3
+
+
+449. PointNeXt
+
+GitHub:
+
+ https://github.com/guochengqian/PointNeXt
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PointNeXt
+
+
+450. PointMLP
+
+GitHub:
+
+ https://github.com/ma-xu/pointMLP-pytorch
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PointMLP
+
+
+451. Point-BERT
+
+GitHub:
+
+ https://github.com/lulutang0608/Point-BERT
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Point-BERT
+
+
+452. Point-MAE
+
+GitHub:
+
+ https://github.com/Pang-Yatian/Point-MAE
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Point-MAE
+
+
+453. Point-M2AE
+
+GitHub:
+
+ https://github.com/ZrrSkywalker/Point-M2AE
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Point-M2AE
+
+
+454. Point-Voxel Transformer
+
+GitHub:
+
+ https://github.com/hehefan/Point-Voxel-Transformer
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Point-Voxel%20Transformer
+
+
+455. Voxel Transformer
+
+GitHub:
+
+ https://github.com/hzxie/VoxelTransformer
+
+Hugging Face:
+
+ https://huggingface.co/models?search=VoxelTransformer
+
+
+456. VoxelNet
+
+GitHub:
+
+ https://github.com/qianguih/voxelnet
+
+Hugging Face:
+
+ https://huggingface.co/models?search=VoxelNet
+
+
+457. SECOND
+
+GitHub:
+
+ https://github.com/traveller59/second.pytorch
+
+Hugging Face:
+
+ https://huggingface.co/models?search=SECOND%203D
+
+
+458. PV-RCNN
+
+GitHub:
+
+ https://github.com/open-mmlab/OpenPCDet
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PV-RCNN
+
+
+459. CenterPoint
+
+GitHub:
+
+ https://github.com/tianweiy/CenterPoint
+
+Hugging Face:
+
+ https://huggingface.co/models?search=CenterPoint%203D
+
+
+460. Part-A2
+
+GitHub:
+
+ https://github.com/open-mmlab/OpenPCDet
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Part-A2
+
+
+461. PointRCNN
+
+GitHub:
+
+ https://github.com/sshaoshuai/PointRCNN
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PointRCNN
+
+
+462. 3DSSD
+
+GitHub:
+
+ https://github.com/dvlab-research/3DSSD
+
+Hugging Face:
+
+ https://huggingface.co/models?search=3DSSD
+
+
+463. VoteNet
+
+GitHub:
+
+ https://github.com/facebookresearch/votenet
+
+Hugging Face:
+
+ https://huggingface.co/models?search=VoteNet
+
+
+464. H3DNet
+
+GitHub:
+
+ https://github.com/zaiweizhang/H3DNet
+
+Hugging Face:
+
+ https://huggingface.co/models?search=H3DNet
+
+
+465. Group-Free 3D
+
+GitHub:
+
+ https://github.com/zeliu98/Group-Free-3D
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Group-Free%203D
+
+
+466. 3DETR
+
+GitHub:
+
+ https://github.com/facebookresearch/3detr
+
+Hugging Face:
+
+ https://huggingface.co/models?search=3DETR
+
+
+467. PETR
+
+GitHub:
+
+ https://github.com/megvii-research/PETR
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PETR%203D
+
+
+468. BEVFormer
+
+GitHub:
+
+ https://github.com/fundamentalvision/BEVFormer
+
+Hugging Face:
+
+ https://huggingface.co/models?search=BEVFormer
+
+
+469. BEVDet
+
+GitHub:
+
+ https://github.com/HuangJunJie2017/BEVDet
+
+Hugging Face:
+
+ https://huggingface.co/models?search=BEVDet
+
+
+470. BEVDepth
+
+GitHub:
+
+ https://github.com/Megvii-BaseDetection/BEVDepth
+
+Hugging Face:
+
+ https://huggingface.co/models?search=BEVDepth
+
+
+471. BEVFusion
+
+GitHub:
+
+ https://github.com/mit-han-lab/bevfusion
+
+Hugging Face:
+
+ https://huggingface.co/models?search=BEVFusion
+
+
+472. BEVFormerV2
+
+GitHub:
+
+ https://github.com/fundamentalvision/BEVFormer
+
+Hugging Face:
+
+ https://huggingface.co/models?search=BEVFormerV2
+
+
+473. PETRv2
+
+GitHub:
+
+ https://github.com/megvii-research/PETR
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PETRv2
+
+
+474. DETR3D
+
+GitHub:
+
+ https://github.com/WangYueFt/detr3d
+
+Hugging Face:
+
+ https://huggingface.co/models?search=DETR3D
+
+
+475. FCOS3D
+
+GitHub:
+
+ https://github.com/open-mmlab/mmdetection3d
+
+Hugging Face:
+
+ https://huggingface.co/models?search=FCOS3D
+
+
+476. MonoDLE
+
+GitHub:
+
+ https://github.com/xinzhuma/monodle
+
+Hugging Face:
+
+ https://huggingface.co/models?search=MonoDLE
+
+
+477. MonoFlex
+
+GitHub:
+
+ https://github.com/yanjianmo/MonoFlex
+
+Hugging Face:
+
+ https://huggingface.co/models?search=MonoFlex
+
+
+478. MonoCon
+
+GitHub:
+
+ https://github.com/2gunsu/monocon-pytorch
+
+Hugging Face:
+
+ https://huggingface.co/models?search=MonoCon
+
+
+479. GUPNet
+
+GitHub:
+
+ https://github.com/SuperMHP/GUPNet
+
+Hugging Face:
+
+ https://huggingface.co/models?search=GUPNet
+
+
+480. DD3D
+
+GitHub:
+
+ https://github.com/TRI-ML/dd3d
+
+Hugging Face:
+
+ https://huggingface.co/models?search=DD3D
+
+
+481. ImVoxelNet
+
+GitHub:
+
+ https://github.com/open-mmlab/mmdetection3d
+
+Hugging Face:
+
+ https://huggingface.co/models?search=ImVoxelNet
+
+
+482. SMOKE
+
+GitHub:
+
+ https://github.com/lzccccc/SMOKE
+
+Hugging Face:
+
+ https://huggingface.co/models?search=SMOKE%203D
+
+
+483. RTM3D
+
+GitHub:
+
+ https://github.com/Banconxuan/RTM3D
+
+Hugging Face:
+
+ https://huggingface.co/models?search=RTM3D
+
+
+484. CaDDN
+
+GitHub:
+
+ https://github.com/TRAILab/CaDDN
+
+Hugging Face:
+
+ https://huggingface.co/models?search=CaDDN
+
+
+485. MonoScene
+
+GitHub:
+
+ https://github.com/astra-vision/MonoScene
+
+Hugging Face:
+
+ https://huggingface.co/models?search=MonoScene
+
+
+486. TPVFormer
+
+GitHub:
+
+ https://github.com/wzzheng/TPVFormer
+
+Hugging Face:
+
+ https://huggingface.co/models?search=TPVFormer
+
+
+487. OccFormer
+
+GitHub:
+
+ https://github.com/zhangyp15/OccFormer
+
+Hugging Face:
+
+ https://huggingface.co/models?search=OccFormer
+
+
+488. SurroundOcc
+
+GitHub:
+
+ https://github.com/weiyithu/SurroundOcc
+
+Hugging Face:
+
+ https://huggingface.co/models?search=SurroundOcc
+
+
+489. Occ3D
+
+GitHub:
+
+ https://github.com/Tsinghua-MARS-Lab/Occ3D
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Occ3D
+
+
+490. OpenOccupancy
+
+GitHub:
+
+ https://github.com/JeffWang987/OpenOccupancy
+
+Hugging Face:
+
+ https://huggingface.co/models?search=OpenOccupancy
+
+
+491. VoxFormer
+
+GitHub:
+
+ https://github.com/NVlabs/VoxFormer
+
+Hugging Face:
+
+ https://huggingface.co/models?search=VoxFormer
+
+
+492. SurroundDepth
+
+GitHub:
+
+ https://github.com/weiyithu/SurroundDepth
+
+Hugging Face:
+
+ https://huggingface.co/models?search=SurroundDepth
+
+
+493. BEVStereo
+
+GitHub:
+
+ https://github.com/Megvii-BaseDetection/BEVStereo
+
+Hugging Face:
+
+ https://huggingface.co/models?search=BEVStereo
+
+
+494. MVSFormer++
+
+GitHub:
+
+ https://github.com/xy-guo/MVSFormer
+
+Hugging Face:
+
+ https://huggingface.co/models?search=MVSFormer%2B%2B
+
+
+495. GeoMVSNet
+
+GitHub:
+
+ https://github.com/pengHTYX/GeoMVSNet
+
+Hugging Face:
+
+ https://huggingface.co/models?search=GeoMVSNet
+
+
+496. CasMVSNet
+
+GitHub:
+
+ https://github.com/alibaba/CasMVSNet
+
+Hugging Face:
+
+ https://huggingface.co/models?search=CasMVSNet
+
+
+497. PatchmatchNet
+
+GitHub:
+
+ https://github.com/FangjinhuaWang/PatchmatchNet
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PatchmatchNet
+
+
+498. MVSNet
+
+GitHub:
+
+ https://github.com/YoYo000/MVSNet
+
+Hugging Face:
+
+ https://huggingface.co/models?search=MVSNet
+
+
+499. PointMVSNet
+
+GitHub:
+
+ https://github.com/FangjinhuaWang/PointMVSNet
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PointMVSNet
+
+
+500. NeuralRecon
+
+GitHub:
+
+ https://github.com/zju3dv/NeuralRecon
+
+Hugging Face:
+
+ https://huggingface.co/models?search=NeuralRecon
+
+
+501. NeRF2Mesh
+
+GitHub:
+
+ https://github.com/cgtuebingen/NeRF2Mesh
+
+Hugging Face:
+
+ https://huggingface.co/models?search=NeRF2Mesh
+
+
+502. NeRF2Mesh++
+
+GitHub:
+
+ https://github.com/cgtuebingen/NeRF2Mesh
+
+Hugging Face:
+
+ https://huggingface.co/models?search=NeRF2Mesh
+
+
+503. NeuMesh
+
+GitHub:
+
+ https://github.com/TencentARC/NeuMesh
+
+Hugging Face:
+
+ https://huggingface.co/models?search=NeuMesh
+
+
+504. Neuralangelo
+
+GitHub:
+
+ https://github.com/NVlabs/neuralangelo
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Neuralangelo
+
+
+505. NeuralWarp
+
+GitHub:
+
+ https://github.com/NVlabs/NeuralWarp
+
+Hugging Face:
+
+ https://huggingface.co/models?search=NeuralWarp
+
+
+506. NeuralRecon
+
+GitHub:
+
+ https://github.com/zju3dv/NeuralRecon
+
+Hugging Face:
+
+ https://huggingface.co/models?search=NeuralRecon
+
+
+507. NeuralRecon-W
+
+GitHub:
+
+ https://github.com/zju3dv/NeuralRecon
+
+Hugging Face:
+
+ https://huggingface.co/models?search=NeuralRecon
+
+
+508. NeuralRGB-D
+
+GitHub:
+
+ https://github.com/charlesCXK/Neural-RGB-D
+
+Hugging Face:
+
+ https://huggingface.co/models?search=NeuralRGB-D
+
+
+509. NeuralRecon++
+
+GitHub:
+
+ https://github.com/zju3dv/NeuralRecon
+
+Hugging Face:
+
+ https://huggingface.co/models?search=NeuralRecon%2B%2B
+
+
+510. Atlas
+
+GitHub:
+
+ https://github.com/nihalsid/atlas
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Atlas%203D
+
+
+511. Atlas3D
+
+GitHub:
+
+ https://github.com/nihalsid/atlas
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Atlas3D
+
+
+512. SurfaceNet
+
+GitHub:
+
+ https://github.com/GhiXu/SurfaceNet
+
+Hugging Face:
+
+ https://huggingface.co/models?search=SurfaceNet
+
+
+513. SurfaceNet++
+
+GitHub:
+
+ https://github.com/GhiXu/SurfaceNet
+
+Hugging Face:
+
+ https://huggingface.co/models?search=SurfaceNet
+
+
+514. 3D-R2N2
+
+GitHub:
+
+ https://github.com/chrischoy/3D-R2N2
+
+Hugging Face:
+
+ https://huggingface.co/models?search=3D-R2N2
+
+
+515. Pix2Vox
+
+GitHub:
+
+ https://github.com/hzxie/Pix2Vox
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Pix2Vox
+
+
+516. Pix2Vox++
+
+GitHub:
+
+ https://github.com/hzxie/Pix2Vox
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Pix2Vox%2B%2B
+
+
+517. GRNet
+
+GitHub:
+
+ https://github.com/hzxie/GRNet
+
+Hugging Face:
+
+ https://huggingface.co/models?search=GRNet
+
+
+518. ShapeHD
+
+GitHub:
+
+ https://github.com/hzxie/ShapeHD
+
+Hugging Face:
+
+ https://huggingface.co/models?search=ShapeHD
+
+
+519. 3D-LMNet
+
+GitHub:
+
+ https://github.com/chrischoy/3D-LMNet
+
+Hugging Face:
+
+ https://huggingface.co/models?search=3D-LMNet
+
+
+520. PointFlow
+
+GitHub:
+
+ https://github.com/stevenygd/PointFlow
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PointFlow
+
+
+521. PointFlow-Objaverse
+
+GitHub:
+
+ https://github.com/stevenygd/PointFlow
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PointFlow%20Objaverse
+
+
+522. 3DShape2VecSet
+
+GitHub:
+
+ https://github.com/1zb/3DShape2VecSet
+
+Hugging Face:
+
+ https://huggingface.co/models?search=3DShape2VecSet
+
+
+523. ShapeFormer
+
+GitHub:
+
+ https://github.com/QiujieDong/ShapeFormer
+
+Hugging Face:
+
+ https://huggingface.co/models?search=ShapeFormer
+
+
+524. DeepSDF
+
+GitHub:
+
+ https://github.com/facebookresearch/DeepSDF
+
+Hugging Face:
+
+ https://huggingface.co/models?search=DeepSDF
+
+
+525. DeepSDF-ShapeNet
+
+GitHub:
+
+ https://github.com/facebookresearch/DeepSDF
+
+Hugging Face:
+
+ https://huggingface.co/models?search=DeepSDF%20ShapeNet
+
+
+526. Occupancy Networks
+
+GitHub:
+
+ https://github.com/autonomousvision/occupancy_networks
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Occupancy%20Networks
+
+
+527. ConvONet
+
+GitHub:
+
+ https://github.com/autonomousvision/convolutional_occupancy_networks
+
+Hugging Face:
+
+ https://huggingface.co/models?search=ConvONet
+
+
+528. IF-Net
+
+GitHub:
+
+ https://github.com/jchibane/if-net
+
+Hugging Face:
+
+ https://huggingface.co/models?search=IF-Net
+
+
+529. IF-Net++
+
+GitHub:
+
+ https://github.com/jchibane/if-net
+
+Hugging Face:
+
+ https://huggingface.co/models?search=IF-Net%2B%2B
+
+
+530. ShapeNet-Generation
+
+GitHub:
+
+ https://github.com/ShapeNet/ShapeNet
+
+Hugging Face:
+
+ https://huggingface.co/datasets/ShapeNet
+
+
+531. Point-E
+
+GitHub:
+
+ https://github.com/openai/point-e
+
+Hugging Face:
+
+ https://huggingface.co/openai/point-e
+
+
+532. Shap-E
+
+GitHub:
+
+ https://github.com/openai/shap-e
+
+Hugging Face:
+
+ https://huggingface.co/openai/shap-e
+
+
+533. Shap-E-Text
+
+GitHub:
+
+ https://github.com/openai/shap-e
+
+Hugging Face:
+
+ https://huggingface.co/openai/shap-e
+
+
+534. Shap-E-Image
+
+GitHub:
+
+ https://github.com/openai/shap-e
+
+Hugging Face:
+
+ https://huggingface.co/openai/shap-e
+
+
+535. Text2Mesh
+
+GitHub:
+
+ https://github.com/threedle/text2mesh
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Text2Mesh
+
+
+536. MeshDiffusion
+
+GitHub:
+
+ https://github.com/openai/point-e
+
+Hugging Face:
+
+ https://huggingface.co/models?search=MeshDiffusion
+
+
+537. MeshGPT
+
+GitHub:
+
+ https://github.com/audi/MeshGPT
+
+Hugging Face:
+
+ https://huggingface.co/ChuangYi/MeshGPT
+
+
+538. MeshGPT-ShapeNet
+
+GitHub:
+
+ https://github.com/audi/MeshGPT
+
+Hugging Face:
+
+ https://huggingface.co/models?search=MeshGPT
+
+
+539. MeshAnything
+
+GitHub:
+
+ https://github.com/buaacyw/MeshAnything
+
+Hugging Face:
+
+ https://huggingface.co/Yiwen-ntu/MeshAnything
+
+
+540. MeshAnything V2
+
+GitHub:
+
+ https://github.com/buaacyw/MeshAnything
+
+Hugging Face:
+
+ https://huggingface.co/Yiwen-ntu/MeshAnythingV2
+
+
+541. MeshAnything V2-XL
+
+GitHub:
+
+ https://github.com/buaacyw/MeshAnything
+
+Hugging Face:
+
+ https://huggingface.co/Yiwen-ntu/MeshAnythingV2
+
+
+542. PartCrafter
+
+GitHub:
+
+ https://github.com/wgsxm/PartCrafter
+
+Hugging Face:
+
+ https://huggingface.co/wgsxm/PartCrafter
+
+
+543. PartCrafter-Large
+
+GitHub:
+
+ https://github.com/wgsxm/PartCrafter
+
+Hugging Face:
+
+ https://huggingface.co/wgsxm/PartCrafter
+
+
+544. PartGen
+
+GitHub:
+
+ https://github.com/Seed3D/PartGen
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PartGen
+
+
+545. Part123
+
+GitHub:
+
+ https://github.com/Seed3D/Part123
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Part123
+
+
+546. PartNet
+
+GitHub:
+
+ https://github.com/daerduoCarey/partnet_dataset
+
+Hugging Face:
+
+ https://huggingface.co/datasets/ShapeNet/PartNet
+
+
+547. PartNet-Mobility
+
+GitHub:
+
+ https://github.com/haosulab/PartNet-Mobility
+
+Hugging Face:
+
+ https://huggingface.co/datasets/PartNet-Mobility
+
+
+548. ShapeCrafter
+
+GitHub:
+
+ https://github.com/ShapeCrafter/ShapeCrafter
+
+Hugging Face:
+
+ https://huggingface.co/models?search=ShapeCrafter
+
+
+549. ShapeFormer
+
+GitHub:
+
+ https://github.com/QiujieDong/ShapeFormer
+
+Hugging Face:
+
+ https://huggingface.co/models?search=ShapeFormer
+
+
+550. 3DShape2VecSet
+
+GitHub:
+
+ https://github.com/1zb/3DShape2VecSet
+
+Hugging Face:
+
+ https://huggingface.co/models?search=3DShape2VecSet
+
+
+551. 3DGen
+
+GitHub:
+
+ https://github.com/3DTopia/3DGen
+
+Hugging Face:
+
+ https://huggingface.co/models?search=3DGen
+
+
+552. 3DGen-Mesh
+
+GitHub:
+
+ https://github.com/3DTopia/3DGen
+
+Hugging Face:
+
+ https://huggingface.co/models?search=3DGen%20Mesh
+
+
+553. 3DGen-Texture
+
+GitHub:
+
+ https://github.com/3DTopia/3DGen
+
+Hugging Face:
+
+ https://huggingface.co/models?search=3DGen%20Texture
+
+
+554. Dream3D
+
+GitHub:
+
+ https://github.com/dream3d/Dream3D
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Dream3D
+
+
+555. DreamCraft3D
+
+GitHub:
+
+ https://github.com/deepseek-ai/DreamCraft3D
+
+Hugging Face:
+
+ https://huggingface.co/models?search=DreamCraft3D
+
+
+556. DreamCraft3D++
+
+GitHub:
+
+ https://github.com/deepseek-ai/DreamCraft3D
+
+Hugging Face:
+
+ https://huggingface.co/models?search=DreamCraft3D%2B%2B
+
+
+557. Fantasia3D
+
+GitHub:
+
+ https://github.com/Gorilla-Lab-SCUT/Fantasia3D
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Fantasia3D
+
+
+558. ProlificDreamer
+
+GitHub:
+
+ https://github.com/thu-ml/prolificdreamer
+
+Hugging Face:
+
+ https://huggingface.co/models?search=ProlificDreamer
+
+
+559. DreamTime
+
+GitHub:
+
+ https://github.com/ML-GSAI/DreamTime
+
+Hugging Face:
+
+ https://huggingface.co/models?search=DreamTime
+
+
+560. Latent-NeRF
+
+GitHub:
+
+ https://github.com/eladrich/latent-nerf
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Latent-NeRF
+
+
+561. Magic123
+
+GitHub:
+
+ https://github.com/guochengqian/Magic123
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Magic123
+
+
+562. RealFusion
+
+GitHub:
+
+ https://github.com/lukemelas/realfusion
+
+Hugging Face:
+
+ https://huggingface.co/models?search=RealFusion
+
+
+563. ZeroNVS
+
+GitHub:
+
+ https://github.com/primecai/ZeroNVS
+
+Hugging Face:
+
+ https://huggingface.co/models?search=ZeroNVS
+
+
+564. Consistent123
+
+GitHub:
+
+ https://github.com/LIU-yifang/Consistent123
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Consistent123
+
+
+565. ViewFusion
+
+GitHub:
+
+ https://github.com/facebookresearch/ViewFusion
+
+Hugging Face:
+
+ https://huggingface.co/models?search=ViewFusion
+
+
+566. SparseFusion
+
+GitHub:
+
+ https://github.com/zhizdev/SparseFusion
+
+Hugging Face:
+
+ https://huggingface.co/models?search=SparseFusion
+
+
+567. SparseNeuS
+
+GitHub:
+
+ https://github.com/Totoro97/SparseNeuS
+
+Hugging Face:
+
+ https://huggingface.co/models?search=SparseNeuS
+
+
+568. RegNeRF
+
+GitHub:
+
+ https://github.com/ash/regnerf
+
+Hugging Face:
+
+ https://huggingface.co/models?search=RegNeRF
+
+
+569. DietNeRF
+
+GitHub:
+
+ https://github.com/DveloperY0115/DietNeRF
+
+Hugging Face:
+
+ https://huggingface.co/models?search=DietNeRF
+
+
+570. Mip-NeRF
+
+GitHub:
+
+ https://github.com/google/mipnerf
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Mip-NeRF
+
+
+571. Mip-NeRF 360
+
+GitHub:
+
+ https://github.com/google-research/multinerf
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Mip-NeRF%20360
+
+
+572. NeRF-W
+
+GitHub:
+
+ https://github.com/giodrago/NeRF-W
+
+Hugging Face:
+
+ https://huggingface.co/models?search=NeRF-W
+
+
+573. Mega-NeRF
+
+GitHub:
+
+ https://github.com/zirui-ray-liu/megane
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Mega-NeRF
+
+
+574. Block-NeRF
+
+GitHub:
+
+ https://github.com/wayveai/Block-NeRF
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Block-NeRF
+
+
+575. Nerfacto
+
+GitHub:
+
+ https://github.com/nerfstudio-project/nerfstudio
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Nerfacto
+
+
+576. NeRFStudio
+
+GitHub:
+
+ https://github.com/nerfstudio-project/nerfstudio
+
+Hugging Face:
+
+ https://huggingface.co/models?search=NeRFStudio
+
+
+577. SDFStudio
+
+GitHub:
+
+ https://github.com/autonomousvision/sdfstudio
+
+Hugging Face:
+
+ https://huggingface.co/models?search=SDFStudio
+
+
+578. Nerfstudio-VolSDF
+
+GitHub:
+
+ https://github.com/nerfstudio-project/nerfstudio
+
+Hugging Face:
+
+ https://huggingface.co/models?search=VolSDF
+
+
+579. Nerfstudio-NeuS
+
+GitHub:
+
+ https://github.com/nerfstudio-project/nerfstudio
+
+Hugging Face:
+
+ https://huggingface.co/models?search=NeuS
+
+
+580. Gaussian Splatting
+
+GitHub:
+
+ https://github.com/graphdeco-inria/gaussian-splatting
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Gaussian%20Splatting
+
+
+581. Mip-Splatting
+
+GitHub:
+
+ https://github.com/autonomousvision/mip-splatting
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Mip-Splatting
+
+
+582. Scaffold-GS
+
+GitHub:
+
+ https://github.com/city-super/Scaffold-GS
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Scaffold-GS
+
+
+583. Octree-GS
+
+GitHub:
+
+ https://github.com/city-super/Octree-GS
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Octree-GS
+
+
+584. SuGaR
+
+GitHub:
+
+ https://github.com/Anttwo/SuGaR
+
+Hugging Face:
+
+ https://huggingface.co/models?search=SuGaR
+
+
+585. GaussianEditor
+
+GitHub:
+
+ https://github.com/buaacyw/GaussianEditor
+
+Hugging Face:
+
+ https://huggingface.co/models?search=GaussianEditor
+
+
+586. GaussianEditor++
+
+GitHub:
+
+ https://github.com/buaacyw/GaussianEditor
+
+Hugging Face:
+
+ https://huggingface.co/models?search=GaussianEditor
+
+
+587. GaussianDreamer
+
+GitHub:
+
+ https://github.com/hustvl/GaussianDreamer
+
+Hugging Face:
+
+ https://huggingface.co/models?search=GaussianDreamer
+
+
+588. DreamGaussian
+
+GitHub:
+
+ https://github.com/dreamgaussian/dreamgaussian
+
+Hugging Face:
+
+ https://huggingface.co/models?search=DreamGaussian
+
+
+589. Gamba
+
+GitHub:
+
+ https://github.com/apple/ml-gamba
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Gamba
+
+
+590. Gamba3D
+
+GitHub:
+
+ https://github.com/apple/ml-gamba
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Gamba3D
+
+
+591. PointDreamer
+
+GitHub:
+
+ https://github.com/RunpeiDong/PointDreamer
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PointDreamer
+
+
+592. Point2Mesh
+
+GitHub:
+
+ https://github.com/ranahanocka/point2mesh
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Point2Mesh
+
+
+593. Point2Mesh++
+
+GitHub:
+
+ https://github.com/ranahanocka/point2mesh
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Point2Mesh%2B%2B
+
+
+594. Neuralangelo
+
+GitHub:
+
+ https://github.com/NVlabs/neuralangelo
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Neuralangelo
+
+
+595. NeuS
+
+GitHub:
+
+ https://github.com/Totoro97/NeuS
+
+Hugging Face:
+
+ https://huggingface.co/models?search=NeuS
+
+
+596. NeuS2
+
+GitHub:
+
+ https://github.com/Totoro97/NeuS
+
+Hugging Face:
+
+ https://huggingface.co/models?search=NeuS2
+
+
+597. VolSDF
+
+GitHub:
+
+ https://github.com/lioryariv/volsdf
+
+Hugging Face:
+
+ https://huggingface.co/models?search=VolSDF
+
+
+598. MonoSDF
+
+GitHub:
+
+ https://github.com/autonomousvision/monosdf
+
+Hugging Face:
+
+ https://huggingface.co/models?search=MonoSDF
+
+
+599. NeAT
+
+GitHub:
+
+ https://github.com/merlresearch/NeAT
+
+Hugging Face:
+
+ https://huggingface.co/models?search=NeAT
+
+
+600. NeuralRecon
+
+GitHub:
+
+ https://github.com/zju3dv/NeuralRecon
+
+Hugging Face:
+
+ https://huggingface.co/models?search=NeuralRecon
+
+
+601. Pixal3D
+
+GitHub:
+
+ https://github.com/TencentARC/Pixal3D
+
+Hugging Face:
+
+ https://huggingface.co/TencentARC/Pixal3D 
+
+
+602. ReLi3D
+
+GitHub:
+
+ https://github.com/Stability-AI/ReLi3D
+
+Hugging Face:
+
+ https://huggingface.co/StabilityLabs/ReLi3D 
+
+
+603. SPAR3D — Stable Point Aware 3D
+
+GitHub:
+
+ https://github.com/Stability-AI/stable-point-aware-3d
+
+Hugging Face:
+
+ https://huggingface.co/ stabilityai/stable-point-aware-3d
+
+
+604. Stable Fast 3D (SF3D)
+
+GitHub:
+
+ https://github.com/Stability-AI/stable-fast-3d
+
+Hugging Face:
+
+ https://huggingface.co/stabilityai/stable-fast-3d 
+
+
+605. Hunyuan3D-2.1
+
+GitHub:
+
+ https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1
+
+Hugging Face:
+
+ https://huggingface.co/tencent/Hunyuan3D-2.1 
+
+
+606. Hunyuan3D-2.0
+
+GitHub:
+
+ https://github.com/Tencent-Hunyuan/Hunyuan3D-2
+
+Hugging Face:
+
+ https://huggingface.co/tencent/Hunyuan3D-2 
+
+
+607. Hunyuan3D-1.0
+
+GitHub:
+
+ https://github.com/Tencent-Hunyuan/Hunyuan3D-1
+
+Hugging Face:
+
+ https://huggingface.co/tencent/Hunyuan3D-1 
+
+
+608. Step1X-3D
+
+GitHub:
+
+ https://github.com/stepfun-ai/Step1X-3D
+
+Hugging Face:
+
+ https://huggingface.co/stepfun-ai/Step1X-3D 
+
+
+609. Kiss3DGen
+
+GitHub:
+
+ https://github.com/EnVision-Research/Kiss3DGen
+
+Hugging Face:
+
+ https://huggingface.co/LTT/Kiss3DGen 
+
+
+610. Unique3D
+
+GitHub:
+
+ https://github.com/AiuniAI/Unique3D
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Unique3D 
+
+
+611. InstantMesh
+
+GitHub:
+
+ https://github.com/TencentARC/InstantMesh
+
+Hugging Face:
+
+ https://huggingface.co/TencentARC/InstantMesh 
+
+
+612. TripoSR
+
+GitHub:
+
+ https://github.com/VAST-AI-Research/TripoSR
+
+Hugging Face:
+
+ https://huggingface.co/stabilityai/TripoSR
+
+
+613. TripoSR-Remix
+
+GitHub:
+
+ https://github.com/VAST-AI-Research/TripoSR
+
+Hugging Face:
+
+ https://huggingface.co/models?search=TripoSR
+
+
+614. Trellis
+
+GitHub:
+
+ https://github.com/microsoft/TRELLIS
+
+Hugging Face:
+
+ https://huggingface.co/microsoft/TRELLIS
+
+
+615. TRELLIS.2
+
+GitHub:
+
+ https://github.com/microsoft/TRELLIS.2
+
+Hugging Face:
+
+ https://huggingface.co/microsoft/TRELLIS.2
+
+
+616. Direct3D-S2
+
+GitHub:
+
+ https://github.com/Microsoft/Direct3D-S2
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Direct3D-S2
+
+
+617. Direct3D-S2-XL
+
+GitHub:
+
+ https://github.com/Microsoft/Direct3D-S2
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Direct3D-S2-XL
+
+
+618. Rodin
+
+GitHub:
+
+ https://github.com/DeemosTech/Rodin
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Rodin
+
+
+619. RodinHD
+
+GitHub:
+
+ https://github.com/DeemosTech/rodin
+
+Hugging Face:
+
+ https://huggingface.co/models?search=RodinHD
+
+
+620. LGM — Large Gaussian Model
+
+GitHub:
+
+ https://github.com/3DTopia/LGM
+
+Hugging Face:
+
+ https://huggingface.co/ashawkey/LGM
+
+
+621. LGM-Omni
+
+GitHub:
+
+ https://github.com/3DTopia/LGM
+
+Hugging Face:
+
+ https://huggingface.co/models?search=LGM-Omni
+
+
+622. Instant3D
+
+GitHub:
+
+ https://github.com/TencentARC/Instant3D
+
+Hugging Face:
+
+ https://huggingface.co/TencentARC/Instant3D
+
+
+623. One-2-3-45
+
+GitHub:
+
+ https://github.com/One-2-3-45/One-2-3-45
+
+Hugging Face:
+
+ https://huggingface.co/models?search=One-2-3-45
+
+
+624. One-2-3-45++
+
+GitHub:
+
+ https://github.com/One-2-3-45/One-2-3-45
+
+Hugging Face:
+
+ https://huggingface.co/models?search=One-2-3-45%2B%2B
+
+
+625. CRM — Consistent Reconstruction Model
+
+GitHub:
+
+ https://github.com/Za-yiyang/CRM
+
+Hugging Face:
+
+ https://huggingface.co/models?search=CRM%203D
+
+
+626. Instant-NVR
+
+GitHub:
+
+ https://github.com/3DTopia/Instant-NVR
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Instant-NVR
+
+
+627. Instant-NVR++
+
+GitHub:
+
+ https://github.com/3DTopia/Instant-NVR
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Instant-NVR
+
+
+628. Wonder3D
+
+GitHub:
+
+ https://github.com/xxlong0/Wonder3D
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Wonder3D
+
+
+629. SyncDreamer
+
+GitHub:
+
+ https://github.com/liuyuan-pal/SyncDreamer
+
+Hugging Face:
+
+ https://huggingface.co/models?search=SyncDreamer
+
+
+630. SyncDreamer++
+
+GitHub:
+
+ https://github.com/liuyuan-pal/SyncDreamer
+
+Hugging Face:
+
+ https://huggingface.co/models?search=SyncDreamer%2B%2B
+
+
+631. MVDream
+
+GitHub:
+
+ https://github.com/bytedance/MVDream
+
+Hugging Face:
+
+ https://huggingface.co/models?search=MVDream
+
+
+632. Zero123
+
+GitHub:
+
+ https://github.com/cvlab-columbia/zero123
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Zero123
+
+
+633. Zero123-XL
+
+GitHub:
+
+ https://github.com/cvlab-columbia/zero123
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Zero123-XL
+
+
+634. Zero123++
+
+GitHub:
+
+ https://github.com/SUDO-AI-3D/zero123plus
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Zero123%2B%2B
+
+
+635. Zero123++-XL
+
+GitHub:
+
+ https://github.com/SUDO-AI-3D/zero123plus
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Zero123%2B%2B
+
+
+636. ImageDream
+
+GitHub:
+
+ https://github.com/bytedance/ImageDream
+
+Hugging Face:
+
+ https://huggingface.co/models?search=ImageDream
+
+
+637. MVD-Fusion
+
+GitHub:
+
+ https://github.com/TencentARC/MVD-Fusion
+
+Hugging Face:
+
+ https://huggingface.co/models?search=MVD-Fusion
+
+
+638. ViewCrafter
+
+GitHub:
+
+ https://github.com/Drexubery/ViewCrafter
+
+Hugging Face:
+
+ https://huggingface.co/models?search=ViewCrafter
+
+
+639. SV3D
+
+GitHub:
+
+ https://github.com/Stability-AI/generative-models
+
+Hugging Face:
+
+ https://huggingface.co/stabilityai/sv3d
+
+
+640. SV3D-P
+
+GitHub:
+
+ https://github.com/Stability-AI/generative-models
+
+Hugging Face:
+
+ https://huggingface.co/stabilityai/sv3d
+
+
+641. SV3D-U
+
+GitHub:
+
+ https://github.com/Stability-AI/generative-models
+
+Hugging Face:
+
+ https://huggingface.co/stabilityai/sv3d
+
+
+642. Stable Zero123
+
+GitHub:
+
+ https://github.com/SUDO-AI-3D/Stable-Zero123
+
+Hugging Face:
+
+ https://huggingface.co/stabilityai/stable-zero123
+
+
+643. Real3D
+
+GitHub:
+
+ https://github.com/Chrixtar/Real3D
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Real3D
+
+
+644. Real3D++
+
+GitHub:
+
+ https://github.com/Chrixtar/Real3D
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Real3D%2B%2B
+
+
+645. Instant3D++
+
+GitHub:
+
+ https://github.com/TencentARC/Instant3D
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Instant3D%2B%2B
+
+
+646. Sparse3D
+
+GitHub:
+
+ https://github.com/3DTopia/Sparse3D
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Sparse3D
+
+
+647. Sparse3D-v2
+
+GitHub:
+
+ https://github.com/3DTopia/Sparse3D
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Sparse3D
+
+
+648. 3DTopia-XL
+
+GitHub:
+
+ https://github.com/3DTopia/3DTopia
+
+Hugging Face:
+
+ https://huggingface.co/models?search=3DTopia
+
+
+649. 3DTopia-Objaverse
+
+GitHub:
+
+ https://github.com/3DTopia/3DTopia
+
+Hugging Face:
+
+ https://huggingface.co/models?search=3DTopia%20Objaverse
+
+
+650. Roblox Cube 3D
+
+GitHub:
+
+ https://github.com/Roblox/cube
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Roblox%20Cube%203D
+
+651. 3DGen
+
+GitHub:
+
+ https://github.com/Ma-Lab-521/3DGen
+
+Hugging Face:
+
+ https://huggingface.co/models?search=3DGen
+
+
+652. InstantMesh-LRM
+
+GitHub:
+
+ https://github.com/TencentARC/InstantMesh
+
+Hugging Face:
+
+ https://huggingface.co/TencentARC/InstantMesh
+
+
+653. LRM-Zero123
+
+GitHub:
+
+ https://github.com/3DTopia/OpenLRM
+
+Hugging Face:
+
+ https://huggingface.co/models?search=LRM-Zero123
+
+
+654. LRM-Synthetic
+
+GitHub:
+
+ https://github.com/3DTopia/OpenLRM
+
+Hugging Face:
+
+ https://huggingface.co/models?search=LRM-Synthetic
+
+
+655. InstantMesh-Image-to-3D
+
+GitHub:
+
+ https://github.com/TencentARC/InstantMesh
+
+Hugging Face:
+
+ https://huggingface.co/TencentARC/InstantMesh
+
+
+656. TripoSR-Image-to-3D
+
+GitHub:
+
+ https://github.com/VAST-AI-Research/TripoSR
+
+Hugging Face:
+
+ https://huggingface.co/stabilityai/TripoSR
+
+
+657. Stable-Fast-3D
+
+GitHub:
+
+ https://github.com/Stability-AI/stable-fast-3d
+
+Hugging Face:
+
+ https://huggingface.co/stabilityai/stable-fast-3d
+
+
+658. SPAR3D
+
+GitHub:
+
+ https://github.com/Stability-AI/stable-point-aware-3d
+
+Hugging Face:
+
+ https://huggingface.co/stabilityai/stable-point-aware-3d
+
+
+659. SPAR3D-PointAware
+
+GitHub:
+
+ https://github.com/Stability-AI/stable-point-aware-3d
+
+Hugging Face:
+
+ https://huggingface.co/stabilityai/stable-point-aware-3d
+
+
+660. ReLi3D
+
+GitHub:
+
+ https://github.com/Stability-AI/ReLi3D
+
+Hugging Face:
+
+ https://huggingface.co/StabilityLabs/ReLi3D
+
+
+661. Stable3DGen
+
+GitHub:
+
+ https://github.com/Stability-AI/stable-3d-gen
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Stable3DGen
+
+
+662. Stable3DGen-Shape
+
+GitHub:
+
+ https://github.com/Stability-AI/stable-3d-gen
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Stable3DGen
+
+
+663. Stable3DGen-Texture
+
+GitHub:
+
+ https://github.com/Stability-AI/stable-3d-gen
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Stable3DGen
+
+
+664. Stable3DGen-Mesh
+
+GitHub:
+
+ https://github.com/Stability-AI/stable-3d-gen
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Stable3DGen
+
+
+665. Hunyuan3D-DiT
+
+GitHub:
+
+ https://github.com/Tencent-Hunyuan/Hunyuan3D-2
+
+Hugging Face:
+
+ https://huggingface.co/tencent/Hunyuan3D-2
+
+
+666. Hunyuan3D-Paint
+
+GitHub:
+
+ https://github.com/Tencent-Hunyuan/Hunyuan3D-2
+
+Hugging Face:
+
+ https://huggingface.co/tencent/Hunyuan3D-2
+
+
+667. Hunyuan3D-Shape
+
+GitHub:
+
+ https://github.com/Tencent-Hunyuan/Hunyuan3D-2
+
+Hugging Face:
+
+ https://huggingface.co/tencent/Hunyuan3D-2
+
+
+668. Hunyuan3D-Texture
+
+GitHub:
+
+ https://github.com/Tencent-Hunyuan/Hunyuan3D-2
+
+Hugging Face:
+
+ https://huggingface.co/tencent/Hunyuan3D-2
+
+
+669. Hunyuan3D-2mv
+
+GitHub:
+
+ https://github.com/Tencent-Hunyuan/Hunyuan3D-2
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Hunyuan3D-2mv
+
+
+670. Hunyuan3D-2mini
+
+GitHub:
+
+ https://github.com/Tencent-Hunyuan/Hunyuan3D-2
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Hunyuan3D-2mini
+
+
+671. Hunyuan3D-2mv-Turbo
+
+GitHub:
+
+ https://github.com/Tencent-Hunyuan/Hunyuan3D-2
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Hunyuan3D-2mv-Turbo
+
+
+672. Hunyuan3D-2-Turbo
+
+GitHub:
+
+ https://github.com/Tencent-Hunyuan/Hunyuan3D-2
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Hunyuan3D-2-Turbo
+
+
+673. Hunyuan3D-2.1-Shape
+
+GitHub:
+
+ https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1
+
+Hugging Face:
+
+ https://huggingface.co/tencent/Hunyuan3D-2.1
+
+
+674. Hunyuan3D-2.1-Paint
+
+GitHub:
+
+ https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1
+
+Hugging Face:
+
+ https://huggingface.co/tencent/Hunyuan3D-2.1
+
+
+675. Step1X-3D-Shape
+
+GitHub:
+
+ https://github.com/stepfun-ai/Step1X-3D
+
+Hugging Face:
+
+ https://huggingface.co/stepfun-ai/Step1X-3D
+
+
+676. Step1X-3D-Texture
+
+GitHub:
+
+ https://github.com/stepfun-ai/Step1X-3D
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Step1X-3D
+
+
+677. Step1X-3D-Objaverse
+
+GitHub:
+
+ https://github.com/stepfun-ai/Step1X-3D
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Step1X-3D
+
+
+678. InstantMesh-ShapeNet
+
+GitHub:
+
+ https://github.com/TencentARC/InstantMesh
+
+Hugging Face:
+
+ https://huggingface.co/models?search=InstantMesh
+
+
+679. InstantMesh-Objaverse
+
+GitHub:
+
+ https://github.com/TencentARC/InstantMesh
+
+Hugging Face:
+
+ https://huggingface.co/models?search=InstantMesh
+
+
+680. Wonder3D-MVDiffusion
+
+GitHub:
+
+ https://github.com/xxlong0/Wonder3D
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Wonder3D
+
+
+681. Wonder3D-Mesh
+
+GitHub:
+
+ https://github.com/xxlong0/Wonder3D
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Wonder3D
+
+
+682. CRM-Image-to-3D
+
+GitHub:
+
+ https://github.com/Za-yiyang/CRM
+
+Hugging Face:
+
+ https://huggingface.co/models?search=CRM%20Image%203D
+
+
+683. CRM-Text-to-3D
+
+GitHub:
+
+ https://github.com/Za-yiyang/CRM
+
+Hugging Face:
+
+ https://huggingface.co/models?search=CRM%20Text%203D
+
+
+684. LGM-Image-to-3D
+
+GitHub:
+
+ https://github.com/3DTopia/LGM
+
+Hugging Face:
+
+ https://huggingface.co/ashawkey/LGM
+
+
+685. LGM-MultiView
+
+GitHub:
+
+ https://github.com/3DTopia/LGM
+
+Hugging Face:
+
+ https://huggingface.co/ashawkey/LGM
+
+
+686. GaussianDreamer-Image
+
+GitHub:
+
+ https://github.com/hustvl/GaussianDreamer
+
+Hugging Face:
+
+ https://huggingface.co/models?search=GaussianDreamer
+
+
+687. GaussianDreamer-Text
+
+GitHub:
+
+ https://github.com/hustvl/GaussianDreamer
+
+Hugging Face:
+
+ https://huggingface.co/models?search=GaussianDreamer
+
+
+688. DreamGaussian-Image
+
+GitHub:
+
+ https://github.com/dreamgaussian/dreamgaussian
+
+Hugging Face:
+
+ https://huggingface.co/models?search=DreamGaussian
+
+
+689. DreamGaussian-Text
+
+GitHub:
+
+ https://github.com/dreamgaussian/dreamgaussian
+
+Hugging Face:
+
+ https://huggingface.co/models?search=DreamGaussian
+
+
+690. Point-E-Text-to-3D
+
+GitHub:
+
+ https://github.com/openai/point-e
+
+Hugging Face:
+
+ https://huggingface.co/openai/point-e
+
+
+691. Point-E-Image-to-3D
+
+GitHub:
+
+ https://github.com/openai/point-e
+
+Hugging Face:
+
+ https://huggingface.co/openai/point-e
+
+
+692. Shap-E-Text-to-3D
+
+GitHub:
+
+ https://github.com/openai/shap-e
+
+Hugging Face:
+
+ https://huggingface.co/openai/shap-e
+
+
+693. Shap-E-Image-to-3D
+
+GitHub:
+
+ https://github.com/openai/shap-e
+
+Hugging Face:
+
+ https://huggingface.co/openai/shap-e
+
+
+694. MeshGPT-Text-to-Mesh
+
+GitHub:
+
+ https://github.com/audi/MeshGPT
+
+Hugging Face:
+
+ https://huggingface.co/ChuangYi/MeshGPT
+
+
+695. MeshAnything-Image-to-Mesh
+
+GitHub:
+
+ https://github.com/buaacyw/MeshAnything
+
+Hugging Face:
+
+ https://huggingface.co/Yiwen-ntu/MeshAnything
+
+
+696. MeshAnythingV2-Image-to-Mesh
+
+GitHub:
+
+ https://github.com/buaacyw/MeshAnything
+
+Hugging Face:
+
+ https://huggingface.co/Yiwen-ntu/MeshAnythingV2
+
+
+697. PartCrafter-Image-to-3D
+
+GitHub:
+
+ https://github.com/wgsxm/PartCrafter
+
+Hugging Face:
+
+ https://huggingface.co/wgsxm/PartCrafter
+
+
+698. PartGen-Text-to-3D
+
+GitHub:
+
+ https://github.com/Seed3D/PartGen
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PartGen
+
+
+699. PartGen-Image-to-3D
+
+GitHub:
+
+ https://github.com/Seed3D/PartGen
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PartGen
+
+
+700. Part123-Image-to-3D
+
+GitHub:
+
+ https://github.com/Seed3D/Part123
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Part123
+
+
+
+
+
+
+701. InstantMesh-XL
+
+GitHub:
+
+ https://github.com/TencentARC/InstantMesh
+
+Hugging Face:
+
+ https://huggingface.co/models?search=InstantMesh-XL
+
+
+702. InstantMesh-Plus
+
+GitHub:
+
+ https://github.com/TencentARC/InstantMesh
+
+Hugging Face:
+
+ https://huggingface.co/models?search=InstantMesh-Plus
+
+
+703. Trellis-Image-to-3D
+
+GitHub:
+
+ https://github.com/microsoft/TRELLIS
+
+Hugging Face:
+
+ https://huggingface.co/microsoft/TRELLIS
+
+
+704. Trellis-Text-to-3D
+
+GitHub:
+
+ https://github.com/microsoft/TRELLIS
+
+Hugging Face:
+
+ https://huggingface.co/models?search=TRELLIS%20Text%203D
+
+
+705. Trellis-Mesh
+
+GitHub:
+
+ https://github.com/microsoft/TRELLIS
+
+Hugging Face:
+
+ https://huggingface.co/models?search=TRELLIS%20Mesh
+
+
+706. Trellis-3D-Gaussian
+
+GitHub:
+
+ https://github.com/microsoft/TRELLIS
+
+Hugging Face:
+
+ https://huggingface.co/models?search=TRELLIS%203D%20Gaussian
+
+
+707. TRELLIS.2-Image-to-3D
+
+GitHub:
+
+ https://github.com/microsoft/TRELLIS.2
+
+Hugging Face:
+
+ https://huggingface.co/microsoft/TRELLIS.2
+
+
+708. TRELLIS.2-Mesh
+
+GitHub:
+
+ https://github.com/microsoft/TRELLIS.2
+
+Hugging Face:
+
+ https://huggingface.co/models?search=TRELLIS.2%20Mesh
+
+
+709. TRELLIS.2-Texture
+
+GitHub:
+
+ https://github.com/microsoft/TRELLIS.2
+
+Hugging Face:
+
+ https://huggingface.co/models?search=TRELLIS.2%20Texture
+
+
+710. TRELLIS.2-Shape
+
+GitHub:
+
+ https://github.com/microsoft/TRELLIS.2
+
+Hugging Face:
+
+ https://huggingface.co/models?search=TRELLIS.2%20Shape
+
+
+711. Direct3D-S2-Image-to-3D
+
+GitHub:
+
+ https://github.com/Microsoft/Direct3D-S2
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Direct3D-S2
+
+
+712. Direct3D-S2-Mesh
+
+GitHub:
+
+ https://github.com/Microsoft/Direct3D-S2
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Direct3D-S2%20Mesh
+
+
+713. Direct3D-S2-Texture
+
+GitHub:
+
+ https://github.com/Microsoft/Direct3D-S2
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Direct3D-S2%20Texture
+
+
+714. Rodin-3D
+
+GitHub:
+
+ https://github.com/DeemosTech/Rodin
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Rodin%203D
+
+
+715. Rodin-Gen
+
+GitHub:
+
+ https://github.com/DeemosTech/Rodin
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Rodin-Gen
+
+
+716. Rodin-Gen1
+
+GitHub:
+
+ https://github.com/DeemosTech/Rodin
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Rodin-Gen1
+
+
+717. Rodin-Gen2
+
+GitHub:
+
+ https://github.com/DeemosTech/Rodin
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Rodin-Gen2
+
+
+718. Michelangelo
+
+GitHub:
+
+ https://github.com/NeuralCarver/Michelangelo
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Michelangelo%203D
+
+
+719. Michelangelo-Shape
+
+GitHub:
+
+ https://github.com/NeuralCarver/Michelangelo
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Michelangelo%20Shape
+
+
+720. Michelangelo-3D-Generation
+
+GitHub:
+
+ https://github.com/NeuralCarver/Michelangelo
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Michelangelo%203D%20Generation
+
+
+721. 3DShape2VecSet-Generation
+
+GitHub:
+
+ https://github.com/1zb/3DShape2VecSet
+
+Hugging Face:
+
+ https://huggingface.co/models?search=3DShape2VecSet
+
+
+722. PointFlow-3D-Generation
+
+GitHub:
+
+ https://github.com/stevenygd/PointFlow
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PointFlow
+
+
+723. PointFlow-ShapeNet
+
+GitHub:
+
+ https://github.com/stevenygd/PointFlow
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PointFlow%20ShapeNet
+
+
+724. 3D-Diffusion-Policy
+
+GitHub:
+
+ https://github.com/3D-Diffusion-Policy/3D-Diffusion-Policy
+
+Hugging Face:
+
+ https://huggingface.co/models?search=3D-Diffusion-Policy
+
+
+725. 3D-Diffusion-Generator
+
+GitHub:
+
+ https://github.com/3D-Diffusion-Policy/3D-Diffusion-Policy
+
+Hugging Face:
+
+ https://huggingface.co/models?search=3D-Diffusion
+
+
+726. Diffusion-SDF
+
+GitHub:
+
+ https://github.com/ttchengab/Diffusion-SDF
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Diffusion-SDF
+
+
+727. Diffusion-SDF-3D
+
+GitHub:
+
+ https://github.com/ttchengab/Diffusion-SDF
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Diffusion-SDF
+
+
+728. 3DShapeGen
+
+GitHub:
+
+ https://github.com/AutodeskAILab/3DShapeGen
+
+Hugging Face:
+
+ https://huggingface.co/models?search=3DShapeGen
+
+
+729. Shape-E
+
+GitHub:
+
+ https://github.com/openai/shap-e
+
+Hugging Face:
+
+ https://huggingface.co/openai/shap-e
+
+
+730. 3D-LDM
+
+GitHub:
+
+ https://github.com/CompVis/latent-diffusion
+
+Hugging Face:
+
+ https://huggingface.co/models?search=3D-LDM
+
+
+731. Point-Voxel Diffusion
+
+GitHub:
+
+ https://github.com/nicolasdonati/point-voxel-diffusion
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Point-Voxel%20Diffusion
+
+
+732. Point-Diffusion
+
+GitHub:
+
+ https://github.com/luost26/diffusion-point-cloud
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Point%20Diffusion
+
+
+733. Diffusion Probabilistic Models for 3D Point Cloud Generation
+
+GitHub:
+
+ https://github.com/luost26/diffusion-point-cloud
+
+Hugging Face:
+
+ https://huggingface.co/models?search=3D%20Point%20Cloud%20Diffusion
+
+
+734. PointCloud Diffusion
+
+GitHub:
+
+ https://github.com/luost26/diffusion-point-cloud
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PointCloud%20Diffusion
+
+
+735. PVD — Point-Voxel Diffusion
+
+GitHub:
+
+ https://github.com/luost26/diffusion-point-cloud
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PVD%20Point%20Voxel%20Diffusion
+
+
+736. Diffusion Point Cloud
+
+GitHub:
+
+ https://github.com/luost26/diffusion-point-cloud
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Diffusion%20Point%20Cloud
+
+
+737. Point-DAN
+
+GitHub:
+
+ https://github.com/chenlongwhu/PointDAN
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PointDAN
+
+
+738. PointFlow++
+
+GitHub:
+
+ https://github.com/stevenygd/PointFlow
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PointFlow%2B%2B
+
+
+739. PointGrow
+
+GitHub:
+
+ https://github.com/POSTECH-CVLab/pointgrow
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PointGrow
+
+
+740. PointGrow++
+
+GitHub:
+
+ https://github.com/POSTECH-CVLab/pointgrow
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PointGrow%2B%2B
+
+
+741. ShapeGF
+
+GitHub:
+
+ https://github.com/chenlongwhu/ShapeGF
+
+Hugging Face:
+
+ https://huggingface.co/models?search=ShapeGF
+
+
+742. ShapeGF-3D
+
+GitHub:
+
+ https://github.com/chenlongwhu/ShapeGF
+
+Hugging Face:
+
+ https://huggingface.co/models?search=ShapeGF%203D
+
+
+743. DPM3D
+
+GitHub:
+
+ https://github.com/Shape-Lab/DPM3D
+
+Hugging Face:
+
+ https://huggingface.co/models?search=DPM3D
+
+
+744. DiffusionSDF
+
+GitHub:
+
+ https://github.com/ttchengab/Diffusion-SDF
+
+Hugging Face:
+
+ https://huggingface.co/models?search=DiffusionSDF
+
+
+745. Point-E-XL
+
+GitHub:
+
+ https://github.com/openai/point-e
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Point-E-XL
+
+
+746. 3D-PointCloud-Diffusion
+
+GitHub:
+
+ https://github.com/luost26/diffusion-point-cloud
+
+Hugging Face:
+
+ https://huggingface.co/models?search=3D%20PointCloud%20Diffusion
+
+
+747. PointCloud-GAN
+
+GitHub:
+
+ https://github.com/chenlongwhu/PointCloudGAN
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PointCloud-GAN
+
+
+748. 3D-GAN
+
+GitHub:
+
+ https://github.com/zck119/3dgan
+
+Hugging Face:
+
+ https://huggingface.co/models?search=3D-GAN
+
+
+749. 3D-GAN-ShapeNet
+
+GitHub:
+
+ https://github.com/zck119/3dgan
+
+Hugging Face:
+
+ https://huggingface.co/models?search=3D-GAN%20ShapeNet
+
+
+750. Voxel-GAN
+
+GitHub:
+
+ https://github.com/ajbrock/BigGAN-PyTorch
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Voxel-GAN
+
+
+751. 3D-IWGAN
+
+GitHub:
+
+ https://github.com/zhangzc21/3D-IWGAN
+
+Hugging Face:
+
+ https://huggingface.co/models?search=3D-IWGAN
+
+
+752. PointCloud-GAN
+
+GitHub:
+
+ https://github.com/chenlongwhu/PointCloudGAN
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PointCloud-GAN
+
+
+753. PointGAN
+
+GitHub:
+
+ https://github.com/chenlongwhu/PointGAN
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PointGAN
+
+
+754. TreeGAN
+
+GitHub:
+
+ https://github.com/seowok/TreeGAN
+
+Hugging Face:
+
+ https://huggingface.co/models?search=TreeGAN
+
+
+755. TreeGAN-PointCloud
+
+GitHub:
+
+ https://github.com/seowok/TreeGAN
+
+Hugging Face:
+
+ https://huggingface.co/models?search=TreeGAN
+
+
+756. DGCNN-GAN
+
+GitHub:
+
+ https://github.com/WangYueFt/dgcnn
+
+Hugging Face:
+
+ https://huggingface.co/models?search=DGCNN-GAN
+
+
+757. PointNet-GAN
+
+GitHub:
+
+ https://github.com/charlesq34/pointnet
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PointNet-GAN
+
+
+758. PointNet++-GAN
+
+GitHub:
+
+ https://github.com/charlesq34/pointnet2
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PointNet%2B%2B-GAN
+
+
+759. PC-GAN
+
+GitHub:
+
+ https://github.com/chenlongwhu/PointCloudGAN
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PC-GAN
+
+
+760. PointCloud-VAE
+
+GitHub:
+
+ https://github.com/optas/latent_3d_points
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PointCloud-VAE
+
+
+761. Latent 3D Points
+
+GitHub:
+
+ https://github.com/optas/latent_3d_points
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Latent%203D%20Points
+
+
+762. PointCloud-VAE-GAN
+
+GitHub:
+
+ https://github.com/optas/latent_3d_points
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PointCloud-VAE-GAN
+
+
+763. 3D-VAE
+
+GitHub:
+
+ https://github.com/ajbrock/3D-VAE
+
+Hugging Face:
+
+ https://huggingface.co/models?search=3D-VAE
+
+
+764. VoxelVAE
+
+GitHub:
+
+ https://github.com/chrischoy/VoxelNet
+
+Hugging Face:
+
+ https://huggingface.co/models?search=VoxelVAE
+
+
+765. PointVAE
+
+GitHub:
+
+ https://github.com/chenlongwhu/PointVAE
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PointVAE
+
+
+766. PointFlow-VAE
+
+GitHub:
+
+ https://github.com/stevenygd/PointFlow
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PointFlow-VAE
+
+
+767. ShapeVAE
+
+GitHub:
+
+ https://github.com/ShapeVAE/ShapeVAE
+
+Hugging Face:
+
+ https://huggingface.co/models?search=ShapeVAE
+
+
+768. MeshVAE
+
+GitHub:
+
+ https://github.com/ranahanocka/meshvae
+
+Hugging Face:
+
+ https://huggingface.co/models?search=MeshVAE
+
+
+769. MeshRNN
+
+GitHub:
+
+ https://github.com/ranahanocka/mesh-rnn
+
+Hugging Face:
+
+ https://huggingface.co/models?search=MeshRNN
+
+
+770. MeshCNN
+
+GitHub:
+
+ https://github.com/ranahanocka/MeshCNN
+
+Hugging Face:
+
+ https://huggingface.co/models?search=MeshCNN
+
+
+771. MeshCNN-ShapeNet
+
+GitHub:
+
+ https://github.com/ranahanocka/MeshCNN
+
+Hugging Face:
+
+ https://huggingface.co/models?search=MeshCNN
+
+
+772. MeshWalker
+
+GitHub:
+
+ https://github.com/AlonLahav/MeshWalker
+
+Hugging Face:
+
+ https://huggingface.co/models?search=MeshWalker
+
+
+773. MeshNet
+
+GitHub:
+
+ https://github.com/QiujieDong/meshnet
+
+Hugging Face:
+
+ https://huggingface.co/models?search=MeshNet
+
+
+774. MeshNet++
+
+GitHub:
+
+ https://github.com/QiujieDong/meshnet
+
+Hugging Face:
+
+ https://huggingface.co/models?search=MeshNet%2B%2B
+
+
+775. MeshTransformer
+
+GitHub:
+
+ https://github.com/microsoft/MeshTransformer
+
+Hugging Face:
+
+ https://huggingface.co/models?search=MeshTransformer
+
+
+776. MeshGPT-Transformer
+
+GitHub:
+
+ https://github.com/audi/MeshGPT
+
+Hugging Face:
+
+ https://huggingface.co/ChuangYi/MeshGPT
+
+
+777. MeshGPT-Decoder
+
+GitHub:
+
+ https://github.com/audi/MeshGPT
+
+Hugging Face:
+
+ https://huggingface.co/ChuangYi/MeshGPT
+
+
+778. MeshGPT-Tokenizer
+
+GitHub:
+
+ https://github.com/audi/MeshGPT
+
+Hugging Face:
+
+ https://huggingface.co/ChuangYi/MeshGPT
+
+
+779. MeshAnything-Transformer
+
+GitHub:
+
+ https://github.com/buaacyw/MeshAnything
+
+Hugging Face:
+
+ https://huggingface.co/Yiwen-ntu/MeshAnything
+
+
+780. MeshAnythingV2-Transformer
+
+GitHub:
+
+ https://github.com/buaacyw/MeshAnything
+
+Hugging Face:
+
+ https://huggingface.co/Yiwen-ntu/MeshAnythingV2
+
+
+781. Uni3D
+
+GitHub:
+
+ https://github.com/baaivision/Uni3D
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Uni3D
+
+
+782. Point-BERT
+
+GitHub:
+
+ https://github.com/lulutang0608/Point-BERT
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Point-BERT
+
+
+783. Point-MAE
+
+GitHub:
+
+ https://github.com/Pang-Yatian/Point-MAE
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Point-MAE
+
+
+784. Point-M2AE
+
+GitHub:
+
+ https://github.com/ZrrSkywalker/Point-M2AE
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Point-M2AE
+
+
+785. PointGPT
+
+GitHub:
+
+ https://github.com/CGuangyan-BIT/PointGPT
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PointGPT
+
+
+786. PointNeXt
+
+GitHub:
+
+ https://github.com/guochengqian/PointNeXt
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PointNeXt
+
+
+787. PointMLP
+
+GitHub:
+
+ https://github.com/ma-xu/pointMLP-pytorch
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PointMLP
+
+
+788. PointNeXt-XL
+
+GitHub:
+
+ https://github.com/guochengqian/PointNeXt
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PointNeXt-XL
+
+
+789. PointTransformer
+
+GitHub:
+
+ https://github.com/POSTECH-CVLab/point-transformer
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PointTransformer
+
+
+790. PointTransformerV2
+
+GitHub:
+
+ https://github.com/Pointcept/PointTransformerV2
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PointTransformerV2
+
+
+791. PointTransformerV3
+
+GitHub:
+
+ https://github.com/Pointcept/PointTransformerV3
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PointTransformerV3
+
+
+792. PointNeXt-V2
+
+GitHub:
+
+ https://github.com/guochengqian/PointNeXt
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PointNeXt-V2
+
+
+793. PointMamba
+
+GitHub:
+
+ https://github.com/LMD0311/PointMamba
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PointMamba
+
+
+794. PointMamba++
+
+GitHub:
+
+ https://github.com/LMD0311/PointMamba
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PointMamba%2B%2B
+
+
+795. PointMamba-3D
+
+GitHub:
+
+ https://github.com/LMD0311/PointMamba
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PointMamba%203D
+
+
+796. PointRWKV
+
+GitHub:
+
+ https://github.com/PointRWKV/PointRWKV
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PointRWKV
+
+
+797. PointWorld
+
+GitHub:
+
+ https://github.com/Pointcept/PointWorld
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PointWorld
+
+
+798. Point-Voxel Transformer
+
+GitHub:
+
+ https://github.com/hustvl/Point-Voxel-Transformer
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Point-Voxel%20Transformer
+
+
+799. Voxel Transformer
+
+GitHub:
+
+ https://github.com/dvlab-research/voxel-transformer
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Voxel%20Transformer
+
+
+800. VoxelNeXt
+
+GitHub:
+
+ https://github.com/dvlab-research/VoxelNeXt
+
+Hugging Face:
+
+ https://huggingface.co/models?search=VoxelNeXt
+
+
+801. VoxelNet
+
+GitHub:
+
+ https://github.com/tsinghua-rll/3d-point-cloud-detection
+
+Hugging Face:
+
+ https://huggingface.co/models?search=VoxelNet
+
+
+802. SECOND
+
+GitHub:
+
+ https://github.com/traveller59/second.pytorch
+
+Hugging Face:
+
+ https://huggingface.co/models?search=SECOND%203D
+
+
+803. CenterPoint
+
+GitHub:
+
+ https://github.com/tianweiy/CenterPoint
+
+Hugging Face:
+
+ https://huggingface.co/models?search=CenterPoint%203D
+
+
+804. PV-RCNN
+
+GitHub:
+
+ https://github.com/open-mmlab/OpenPCDet
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PV-RCNN
+
+
+805. PV-RCNN++
+
+GitHub:
+
+ https://github.com/open-mmlab/OpenPCDet
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PV-RCNN%2B%2B
+
+
+806. Part-A2-Net
+
+GitHub:
+
+ https://github.com/open-mmlab/OpenPCDet
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Part-A2-Net
+
+
+807. PointRCNN
+
+GitHub:
+
+ https://github.com/sshaoshuai/PointRCNN
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PointRCNN
+
+
+808. 3DSSD
+
+GitHub:
+
+ https://github.com/dvlab-research/3DSSD
+
+Hugging Face:
+
+ https://huggingface.co/models?search=3DSSD
+
+
+809. PointPillars
+
+GitHub:
+
+ https://github.com/nutonomy/second.pytorch
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PointPillars
+
+
+810. CenterFormer
+
+GitHub:
+
+ https://github.com/SmartBot-PJLab/CenterFormer
+
+Hugging Face:
+
+ https://huggingface.co/models?search=CenterFormer
+
+
+811. DSVT
+
+GitHub:
+
+ https://github.com/Haiyang-W/DSVT
+
+Hugging Face:
+
+ https://huggingface.co/models?search=DSVT
+
+
+812. VoxelNeXt-2
+
+GitHub:
+
+ https://github.com/dvlab-research/VoxelNeXt
+
+Hugging Face:
+
+ https://huggingface.co/models?search=VoxelNeXt
+
+
+813. SST
+
+GitHub:
+
+ https://github.com/tusen-ai/SST
+
+Hugging Face:
+
+ https://huggingface.co/models?search=SST%203D%20Detection
+
+
+814. FlatFormer
+
+GitHub:
+
+ https://github.com/mit-han-lab/flatformer
+
+Hugging Face:
+
+ https://huggingface.co/models?search=FlatFormer
+
+
+815. Cylinder3D
+
+GitHub:
+
+ https://github.com/xinge008/Cylinder3D
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Cylinder3D
+
+
+816. SPVNAS
+
+GitHub:
+
+ https://github.com/mit-han-lab/spvnas
+
+Hugging Face:
+
+ https://huggingface.co/models?search=SPVNAS
+
+
+817. MinkowskiNet
+
+GitHub:
+
+ https://github.com/StanfordVL/MinkowskiEngine
+
+Hugging Face:
+
+ https://huggingface.co/models?search=MinkowskiNet
+
+
+818. MinkowskiEngine
+
+GitHub:
+
+ https://github.com/StanfordVL/MinkowskiEngine
+
+Hugging Face:
+
+ https://huggingface.co/models?search=MinkowskiEngine
+
+
+819. SparseConvNet
+
+GitHub:
+
+ https://github.com/facebookresearch/SparseConvNet
+
+Hugging Face:
+
+ https://huggingface.co/models?search=SparseConvNet
+
+
+820. SPFormer
+
+GitHub:
+
+ https://github.com/lxtGH/SPFormer
+
+Hugging Face:
+
+ https://huggingface.co/models?search=SPFormer
+
+
+821. SphereFormer
+
+GitHub:
+
+ https://github.com/dvlab-research/SphereFormer
+
+Hugging Face:
+
+ https://huggingface.co/models?search=SphereFormer
+
+
+822. SSTN
+
+GitHub:
+
+ https://github.com/yanx27/PointNet_PointNet2
+
+Hugging Face:
+
+ https://huggingface.co/models?search=SSTN%203D
+
+
+823. 3D-MPA
+
+GitHub:
+
+ https://github.com/lluisb3/3D-MPA
+
+Hugging Face:
+
+ https://huggingface.co/models?search=3D-MPA
+
+
+824. Mask3D
+
+GitHub:
+
+ https://github.com/JonasSchult/Mask3D
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Mask3D
+
+
+825. SoftGroup
+
+GitHub:
+
+ https://github.com/thangvubk/SoftGroup
+
+Hugging Face:
+
+ https://huggingface.co/models?search=SoftGroup
+
+
+826. PointGroup
+
+GitHub:
+
+ https://github.com/dvlab-research/PointGroup
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PointGroup
+
+
+827. HAIS
+
+GitHub:
+
+ https://github.com/hustvl/HAIS
+
+Hugging Face:
+
+ https://huggingface.co/models?search=HAIS
+
+
+828. SSTNet
+
+GitHub:
+
+ https://github.com/GAP-LAB-CUHK-SZ/SSTNet
+
+Hugging Face:
+
+ https://huggingface.co/models?search=SSTNet%203D
+
+
+829. OccuSeg
+
+GitHub:
+
+ https://github.com/THU-luvision/OccuSeg
+
+Hugging Face:
+
+ https://huggingface.co/models?search=OccuSeg
+
+
+830. 3D-BoNet
+
+GitHub:
+
+ https://github.com/yang7879/3D-BoNet
+
+Hugging Face:
+
+ https://huggingface.co/models?search=3D-BoNet
+
+
+831. GAPartNet
+
+GitHub:
+
+ https://github.com/gapartnet/GAPartNet
+
+Hugging Face:
+
+ https://huggingface.co/models?search=GAPartNet
+
+
+832. PartNet-PartSeg
+
+GitHub:
+
+ https://github.com/daerduoCarey/partnet_dataset
+
+Hugging Face:
+
+ https://huggingface.co/datasets/ShapeNet/PartNet
+
+
+833. PartNet-Mobility
+
+GitHub:
+
+ https://github.com/haosulab/PartNet-Mobility
+
+Hugging Face:
+
+ https://huggingface.co/datasets/PartNet-Mobility
+
+
+834. Shape2Motion
+
+GitHub:
+
+ https://github.com/3D-Motion/Shape2Motion
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Shape2Motion
+
+
+835. Articulated-Object-Net
+
+GitHub:
+
+ https://github.com/daerduoCarey/partnet_dataset
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Articulated%20Object%20Net
+
+
+836. ANCSH
+
+GitHub:
+
+ https://github.com/dragonlong/ANCSH
+
+Hugging Face:
+
+ https://huggingface.co/models?search=ANCSH
+
+
+837. NOCS
+
+GitHub:
+
+ https://github.com/hughw19/NOCS_CVPR2019
+
+Hugging Face:
+
+ https://huggingface.co/models?search=NOCS%203D
+
+
+838. DenseFusion
+
+GitHub:
+
+ https://github.com/j96w/DenseFusion
+
+Hugging Face:
+
+ https://huggingface.co/models?search=DenseFusion
+
+
+839. PVN3D
+
+GitHub:
+
+ https://github.com/ethnhe/PVN3D
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PVN3D
+
+
+840. FFB6D
+
+GitHub:
+
+ https://github.com/ethnhe/FFB6D
+
+Hugging Face:
+
+ https://huggingface.co/models?search=FFB6D
+
+
+841. GDR-Net
+
+GitHub:
+
+ https://github.com/THU-DA-6D-Pose-Group/GDR-Net
+
+Hugging Face:
+
+ https://huggingface.co/models?search=GDR-Net
+
+
+842. CosyPose
+
+GitHub:
+
+ https://github.com/ylabbe/cosypose
+
+Hugging Face:
+
+ https://huggingface.co/models?search=CosyPose
+
+
+843. MegaPose
+
+GitHub:
+
+ https://github.com/megapose6d/megapose6d
+
+Hugging Face:
+
+ https://huggingface.co/models?search=MegaPose
+
+
+844. FoundationPose
+
+GitHub:
+
+ https://github.com/NVlabs/FoundationPose
+
+Hugging Face:
+
+ https://huggingface.co/models?search=FoundationPose
+
+
+845. BundleSDF
+
+GitHub:
+
+ https://github.com/NVlabs/BundleSDF
+
+Hugging Face:
+
+ https://huggingface.co/models?search=BundleSDF
+
+
+846. Neural Object Field
+
+GitHub:
+
+ https://github.com/zju3dv/neural_object_field
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Neural%20Object%20Field
+
+
+847. ObjectSDF
+
+GitHub:
+
+ https://github.com/angeladai/3DMV
+
+Hugging Face:
+
+ https://huggingface.co/models?search=ObjectSDF
+
+
+848. ObjectSDF++
+
+GitHub:
+
+ https://github.com/angeladai/3DMV
+
+Hugging Face:
+
+ https://huggingface.co/models?search=ObjectSDF%2B%2B
+
+
+849. NeuralRecon-Semantic
+
+GitHub:
+
+ https://github.com/zju3dv/NeuralRecon
+
+Hugging Face:
+
+ https://huggingface.co/models?search=NeuralRecon%20Semantic
+
+
+850. Semantic-NeRF
+
+GitHub:
+
+ https://github.com/Harry-Zhi/semantic_nerf
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Semantic-NeRF
+
+
+851. DUSt3R
+
+GitHub:
+
+ https://github.com/naver/dust3r
+
+Hugging Face:
+
+ https://huggingface.co/models?search=DUSt3R
+
+
+852. MASt3R
+
+GitHub:
+
+ https://github.com/naver/mast3r
+
+Hugging Face:
+
+ https://huggingface.co/models?search=MASt3R
+
+
+853. MUSt3R
+
+GitHub:
+
+ https://github.com/naver/must3r
+
+Hugging Face:
+
+ https://huggingface.co/models?search=MUSt3R
+
+
+854. VGGT
+
+GitHub:
+
+ https://github.com/facebookresearch/vggt
+
+Hugging Face:
+
+ https://huggingface.co/facebook/VGGT-1B
+
+
+855. VGGT-1B
+
+GitHub:
+
+ https://github.com/facebookresearch/vggt
+
+Hugging Face:
+
+ https://huggingface.co/facebook/VGGT-1B
+
+
+856. VGGT-Long
+
+GitHub:
+
+ https://github.com/facebookresearch/vggt
+
+Hugging Face:
+
+ https://huggingface.co/models?search=VGGT-Long
+
+
+857. Pi3
+
+GitHub:
+
+ https://github.com/yyfz/Pi3
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Pi3
+
+
+858. Pi3X
+
+GitHub:
+
+ https://github.com/yyfz/Pi3
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Pi3X
+
+
+859. VGGSfM
+
+GitHub:
+
+ https://github.com/facebookresearch/vggsfm
+
+Hugging Face:
+
+ https://huggingface.co/models?search=VGGSfM
+
+
+860. DUSt3R-MultiView
+
+GitHub:
+
+ https://github.com/naver/dust3r
+
+Hugging Face:
+
+ https://huggingface.co/models?search=DUSt3R
+
+
+861. MASt3R-SfM
+
+GitHub:
+
+ https://github.com/naver/mast3r
+
+Hugging Face:
+
+ https://huggingface.co/models?search=MASt3R
+
+
+862. COLMAP
+
+GitHub:
+
+ https://github.com/colmap/colmap
+
+Hugging Face:
+
+ https://huggingface.co/models?search=COLMAP
+
+
+863. OpenMVG
+
+GitHub:
+
+ https://github.com/openMVG/openMVG
+
+Hugging Face:
+
+ https://huggingface.co/models?search=OpenMVG
+
+
+864. OpenSfM
+
+GitHub:
+
+ https://github.com/mapillary/OpenSfM
+
+Hugging Face:
+
+ https://huggingface.co/models?search=OpenSfM
+
+
+865. TheiaSfM
+
+GitHub:
+
+ https://github.com/sweeneychris/TheiaSfM
+
+Hugging Face:
+
+ https://huggingface.co/models?search=TheiaSfM
+
+
+866. AliceVision
+
+GitHub:
+
+ https://github.com/alicevision/AliceVision
+
+Hugging Face:
+
+ https://huggingface.co/models?search=AliceVision
+
+
+867. Meshroom
+
+GitHub:
+
+ https://github.com/alicevision/meshroom
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Meshroom
+
+
+868. Open3D
+
+GitHub:
+
+ https://github.com/isl-org/Open3D
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Open3D
+
+
+869. Kaolin
+
+GitHub:
+
+ https://github.com/NVIDIAGameWorks/kaolin
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Kaolin
+
+
+870. PyTorch3D
+
+GitHub:
+
+ https://github.com/facebookresearch/pytorch3d
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PyTorch3D
+
+
+871. Nerfstudio
+
+GitHub:
+
+ https://github.com/nerfstudio-project/nerfstudio
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Nerfstudio
+
+
+872. Instant-NGP
+
+GitHub:
+
+ https://github.com/NVlabs/instant-ngp
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Instant-NGP
+
+
+873. Plenoxels
+
+GitHub:
+
+ https://github.com/sxyu/svox2
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Plenoxels
+
+
+874. TensoRF
+
+GitHub:
+
+ https://github.com/apchenstu/TensoRF
+
+Hugging Face:
+
+ https://huggingface.co/models?search=TensoRF
+
+
+875. K-Planes
+
+GitHub:
+
+ https://github.com/sarafridov/K-Planes
+
+Hugging Face:
+
+ https://huggingface.co/models?search=K-Planes
+
+
+876. HexPlane
+
+GitHub:
+
+ https://github.com/Caoang327/HexPlane
+
+Hugging Face:
+
+ https://huggingface.co/models?search=HexPlane
+
+
+877. DyNeRF
+
+GitHub:
+
+ https://github.com/facebookresearch/robust-dynrf
+
+Hugging Face:
+
+ https://huggingface.co/models?search=DyNeRF
+
+
+878. D-NeRV
+
+GitHub:
+
+ https://github.com/16lemoing/dnerf
+
+Hugging Face:
+
+ https://huggingface.co/models?search=D-NeRV
+
+
+879. D-NeRF
+
+GitHub:
+
+ https://github.com/albertpumarola/D-NeRF
+
+Hugging Face:
+
+ https://huggingface.co/models?search=D-NeRF
+
+
+880. HyperNeRF
+
+GitHub:
+
+ https://github.com/google/hypernerf
+
+Hugging Face:
+
+ https://huggingface.co/models?search=HyperNeRF
+
+
+881. Nerfies
+
+GitHub:
+
+ https://github.com/google/nerfies
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Nerfies
+
+
+882. BANMo
+
+GitHub:
+
+ https://github.com/facebookresearch/banmo
+
+Hugging Face:
+
+ https://huggingface.co/models?search=BANMo
+
+
+883. ViSER
+
+GitHub:
+
+ https://github.com/facebookresearch/viser
+
+Hugging Face:
+
+ https://huggingface.co/models?search=ViSER
+
+
+884. LASR
+
+GitHub:
+
+ https://github.com/aharley/lasr
+
+Hugging Face:
+
+ https://huggingface.co/models?search=LASR%203D
+
+
+885. MagicPony
+
+GitHub:
+
+ https://github.com/elliottwu/MagicPony
+
+Hugging Face:
+
+ https://huggingface.co/models?search=MagicPony
+
+
+886. CIRCLE
+
+GitHub:
+
+ https://github.com/facebookresearch/CIRCLE
+
+Hugging Face:
+
+ https://huggingface.co/models?search=CIRCLE%203D
+
+
+887. DOVE
+
+GitHub:
+
+ https://github.com/elliottwu/DOVE
+
+Hugging Face:
+
+ https://huggingface.co/models?search=DOVE%203D
+
+
+888. BANMo++
+
+GitHub:
+
+ https://github.com/facebookresearch/banmo
+
+Hugging Face:
+
+ https://huggingface.co/models?search=BANMo
+
+
+889. OmniMotion
+
+GitHub:
+
+ https://github.com/aharley/omnimotion
+
+Hugging Face:
+
+ https://huggingface.co/models?search=OmniMotion
+
+
+890. CoTracker
+
+GitHub:
+
+ https://github.com/facebookresearch/co-tracker
+
+Hugging Face:
+
+ https://huggingface.co/facebook/cotracker3
+
+
+891. CoTracker3
+
+GitHub:
+
+ https://github.com/facebookresearch/co-tracker
+
+Hugging Face:
+
+ https://huggingface.co/facebook/cotracker3
+
+
+892. TAPIR
+
+GitHub:
+
+ https://github.com/google-deepmind/tapnet
+
+Hugging Face:
+
+ https://huggingface.co/models?search=TAPIR
+
+
+893. PIPs++
+
+GitHub:
+
+ https://github.com/aharley/pips2
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PIPs%2B%2B
+
+
+894. RAFT-3D
+
+GitHub:
+
+ https://github.com/princeton-vl/RAFT-3D
+
+Hugging Face:
+
+ https://huggingface.co/models?search=RAFT-3D
+
+
+895. SceneFlowNet
+
+GitHub:
+
+ https://github.com/visinf/scene_flow
+
+Hugging Face:
+
+ https://huggingface.co/models?search=SceneFlowNet
+
+
+896. FlowNet3D
+
+GitHub:
+
+ https://github.com/xingyul/flownet3d
+
+Hugging Face:
+
+ https://huggingface.co/models?search=FlowNet3D
+
+
+897. PointPWC-Net
+
+GitHub:
+
+ https://github.com/DylanWusee/PointPWC
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PointPWC-Net
+
+
+898. FastFlow3D
+
+GitHub:
+
+ https://github.com/NVIDIA/fastflow3d
+
+Hugging Face:
+
+ https://huggingface.co/models?search=FastFlow3D
+
+
+899. NSFP
+
+GitHub:
+
+ https://github.com/Lilac-Lee/NSFP
+
+Hugging Face:
+
+ https://huggingface.co/models?search=NSFP%203D
+
+
+900. 3DFlow
+
+GitHub:
+
+ https://github.com/3DFlow/3DFlow
+
+Hugging Face:
+
+ https://huggingface.co/models?search=3DFlow
+
+
+901. PointOdyssey
+
+GitHub:
+
+ https://github.com/aharley/point_odyssey
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PointOdyssey
+
+
+902. TAP-Vid
+
+GitHub:
+
+ https://github.com/google-deepmind/tapnet
+
+Hugging Face:
+
+ https://huggingface.co/datasets?search=TAP-Vid
+
+
+903. RAFT
+
+GitHub:
+
+ https://github.com/princeton-vl/RAFT
+
+Hugging Face:
+
+ https://huggingface.co/models?search=RAFT
+
+
+904. GMFlow
+
+GitHub:
+
+ https://github.com/haofeixu/gmflow
+
+Hugging Face:
+
+ https://huggingface.co/models?search=GMFlow
+
+
+905. FlowFormer
+
+GitHub:
+
+ https://github.com/drinkingcoder/FlowFormer-Official
+
+Hugging Face:
+
+ https://huggingface.co/models?search=FlowFormer
+
+
+906. FlowFormer++
+
+GitHub:
+
+ https://github.com/drinkingcoder/FlowFormer-Official
+
+Hugging Face:
+
+ https://huggingface.co/models?search=FlowFormer%2B%2B
+
+
+907. UniMatch
+
+GitHub:
+
+ https://github.com/autonomousvision/unimatch
+
+Hugging Face:
+
+ https://huggingface.co/models?search=UniMatch
+
+
+908. NeuFlow
+
+GitHub:
+
+ https://github.com/neu-flow/NeuFlow
+
+Hugging Face:
+
+ https://huggingface.co/models?search=NeuFlow
+
+
+909. RAFT-Stereo
+
+GitHub:
+
+ https://github.com/princeton-vl/RAFT-Stereo
+
+Hugging Face:
+
+ https://huggingface.co/models?search=RAFT-Stereo
+
+
+910. IGEV-Stereo
+
+GitHub:
+
+ https://github.com/gangweiX/IGEV
+
+Hugging Face:
+
+ https://huggingface.co/models?search=IGEV-Stereo
+
+
+911. CREStereo
+
+GitHub:
+
+ https://github.com/megvii-research/CREStereo
+
+Hugging Face:
+
+ https://huggingface.co/models?search=CREStereo
+
+
+912. AANet
+
+GitHub:
+
+ https://github.com/haofeixu/aanet
+
+Hugging Face:
+
+ https://huggingface.co/models?search=AANet%20Stereo
+
+
+913. HITNet
+
+GitHub:
+
+ https://github.com/google-research/google-research/tree/master/hitnet
+
+Hugging Face:
+
+ https://huggingface.co/models?search=HITNet
+
+
+914. PSMNet
+
+GitHub:
+
+ https://github.com/JiaRenChang/PSMNet
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PSMNet
+
+
+915. GANet
+
+GitHub:
+
+ https://github.com/WangYueFt/GANet
+
+Hugging Face:
+
+ https://huggingface.co/models?search=GANet%20Stereo
+
+
+916. GwcNet
+
+GitHub:
+
+ https://github.com/xy-guo/GwcNet
+
+Hugging Face:
+
+ https://huggingface.co/models?search=GwcNet
+
+
+917. AANet-Stereo
+
+GitHub:
+
+ https://github.com/haofeixu/aanet
+
+Hugging Face:
+
+ https://huggingface.co/models?search=AANet
+
+
+918. DeepPruner
+
+GitHub:
+
+ https://github.com/uber-research/DeepPruner
+
+Hugging Face:
+
+ https://huggingface.co/models?search=DeepPruner
+
+
+919. LEAStereo
+
+GitHub:
+
+ https://github.com/XuelianCheng/LEAStereo
+
+Hugging Face:
+
+ https://huggingface.co/models?search=LEAStereo
+
+
+920. AnyNet
+
+GitHub:
+
+ https://github.com/mileyan/AnyNet
+
+Hugging Face:
+
+ https://huggingface.co/models?search=AnyNet%20Stereo
+
+
+921. DUSt3R-3D Reconstruction
+
+GitHub:
+
+ https://github.com/naver/dust3r
+
+Hugging Face:
+
+ https://huggingface.co/naver/DUSt3R_ViTLarge_BaseDecoder_512_dpt
+
+
+922. Point3R
+
+GitHub:
+
+ https://github.com/Pointcept/Point3R
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Point3R
+
+
+923. MonST3R
+
+GitHub:
+
+ https://github.com/neu-vi/MonST3R
+
+Hugging Face:
+
+ https://huggingface.co/models?search=MonST3R
+
+
+924. Flow3D
+
+GitHub:
+
+ https://github.com/vLAR-group/Flow3D
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Flow3D
+
+
+925. Neuralangelo
+
+GitHub:
+
+ https://github.com/NVlabs/neuralangelo
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Neuralangelo
+
+
+926. NeuS
+
+GitHub:
+
+ https://github.com/Totoro97/NeuS
+
+Hugging Face:
+
+ https://huggingface.co/models?search=NeuS
+
+
+927. NeuS2
+
+GitHub:
+
+ https://github.com/Totoro97/NeuS2
+
+Hugging Face:
+
+ https://huggingface.co/models?search=NeuS2
+
+
+928. VolSDF
+
+GitHub:
+
+ https://github.com/lioryariv/volsdf
+
+Hugging Face:
+
+ https://huggingface.co/models?search=VolSDF
+
+
+929. MonoSDF
+
+GitHub:
+
+ https://github.com/autonomousvision/monosdf
+
+Hugging Face:
+
+ https://huggingface.co/models?search=MonoSDF
+
+
+930. NeuralWarp
+
+GitHub:
+
+ https://github.com/cvg/neuralwarp
+
+Hugging Face:
+
+ https://huggingface.co/models?search=NeuralWarp
+
+
+931. NeAT
+
+GitHub:
+
+ https://github.com/ivan-kalyuzhnyy/NeAT
+
+Hugging Face:
+
+ https://huggingface.co/models?search=NeAT%203D
+
+
+932. NeAT3D
+
+GitHub:
+
+ https://github.com/ivan-kalyuzhnyy/NeAT
+
+Hugging Face:
+
+ https://huggingface.co/models?search=NeAT3D
+
+
+933. NeRF
+
+GitHub:
+
+ https://github.com/bmild/nerf
+
+Hugging Face:
+
+ https://huggingface.co/models?search=NeRF
+
+
+934. Mip-NeRF
+
+GitHub:
+
+ https://github.com/google-research/multinerf
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Mip-NeRF
+
+
+935. Mip-NeRF 360
+
+GitHub:
+
+ https://github.com/google-research/multinerf
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Mip-NeRF%20360
+
+
+936. BARF
+
+GitHub:
+
+ https://github.com/chenhsuanlin/bundle-adjusting-NeRF
+
+Hugging Face:
+
+ https://huggingface.co/models?search=BARF%20NeRF
+
+
+937. Nerf--
+
+GitHub:
+
+ https://github.com/ashawkey/torch-ngp
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Nerf%20
+
+
+938. NeRF in the Wild
+
+GitHub:
+
+ https://github.com/bmild/nerf
+
+Hugging Face:
+
+ https://huggingface.co/models?search=NeRF%20in%20the%20Wild
+
+
+939. Mega-NeRF
+
+GitHub:
+
+ https://github.com/caseypeat/mega-nerf
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Mega-NeRF
+
+
+940. Block-NeRF
+
+GitHub:
+
+ https://github.com/Block-NeRF/Block-NeRF
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Block-NeRF
+
+
+941. Urban-NeRF
+
+GitHub:
+
+ https://github.com/Urban-NeRF/Urban-NeRF
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Urban-NeRF
+
+
+942. Mega-NeRF++
+
+GitHub:
+
+ https://github.com/caseypeat/mega-nerf
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Mega-NeRF
+
+
+943. Zip-NeRF
+
+GitHub:
+
+ https://github.com/google-research/multinerf
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Zip-NeRF
+
+
+944. Ref-NeRF
+
+GitHub:
+
+ https://github.com/google-research/multinerf
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Ref-NeRF
+
+
+945. Nerfacto
+
+GitHub:
+
+ https://github.com/nerfstudio-project/nerfstudio
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Nerfacto
+
+
+946. Instant-NGP NeRF
+
+GitHub:
+
+ https://github.com/NVlabs/instant-ngp
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Instant-NGP
+
+
+947. TensoRF-VM
+
+GitHub:
+
+ https://github.com/apchenstu/TensoRF
+
+Hugging Face:
+
+ https://huggingface.co/models?search=TensoRF-VM
+
+
+948. TensoRF-CP
+
+GitHub:
+
+ https://github.com/apchenstu/TensoRF
+
+Hugging Face:
+
+ https://huggingface.co/models?search=TensoRF-CP
+
+
+949. DVGO
+
+GitHub:
+
+ https://github.com/sunset1995/DirectVoxGO
+
+Hugging Face:
+
+ https://huggingface.co/models?search=DVGO
+
+
+950. Plenoxels-Sparse-Voxel
+
+GitHub:
+
+ https://github.com/sxyu/svox2
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Plenoxels
+
+
+951. SNeRG
+
+GitHub:
+
+ https://github.com/google-research/google-research/tree/master/snerg
+
+Hugging Face:
+
+ https://huggingface.co/models?search=SNeRG
+
+
+952. KiloNeRF
+
+GitHub:
+
+ https://github.com/creiser/kilonerf
+
+Hugging Face:
+
+ https://huggingface.co/models?search=KiloNeRF
+
+
+953. FastNeRF
+
+GitHub:
+
+ https://github.com/creiser/fast-nerf
+
+Hugging Face:
+
+ https://huggingface.co/models?search=FastNeRF
+
+
+954. Mega-NeRF-Sparse
+
+GitHub:
+
+ https://github.com/caseypeat/mega-nerf
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Mega-NeRF
+
+
+955. Mip-NeRF 360 Large
+
+GitHub:
+
+ https://github.com/google-research/multinerf
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Mip-NeRF%20360
+
+
+956. NeRFPlayer
+
+GitHub:
+
+ https://github.com/computational-imaging/NeRFPlayer
+
+Hugging Face:
+
+ https://huggingface.co/models?search=NeRFPlayer
+
+
+957. D-NeRF-Video
+
+GitHub:
+
+ https://github.com/albertpumarola/D-NeRF
+
+Hugging Face:
+
+ https://huggingface.co/models?search=D-NeRF
+
+
+958. Nerfies-Deformation
+
+GitHub:
+
+ https://github.com/google/nerfies
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Nerfies
+
+
+959. HyperNeRF-Dynamic
+
+GitHub:
+
+ https://github.com/google/hypernerf
+
+Hugging Face:
+
+ https://huggingface.co/models?search=HyperNeRF
+
+
+960. K-Planes-Dynamic
+
+GitHub:
+
+ https://github.com/sarafridov/K-Planes
+
+Hugging Face:
+
+ https://huggingface.co/models?search=K-Planes
+
+
+961. HexPlane-Dynamic
+
+GitHub:
+
+ https://github.com/Caoang327/HexPlane
+
+Hugging Face:
+
+ https://huggingface.co/models?search=HexPlane
+
+
+962. TiNeuVox
+
+GitHub:
+
+ https://github.com/hustvl/TiNeuVox
+
+Hugging Face:
+
+ https://huggingface.co/models?search=TiNeuVox
+
+
+963. HexPlane++
+
+GitHub:
+
+ https://github.com/Caoang327/HexPlane
+
+Hugging Face:
+
+ https://huggingface.co/models?search=HexPlane%2B%2B
+
+
+964. D-NeRV
+
+GitHub:
+
+ https://github.com/16lemoing/dnerf
+
+Hugging Face:
+
+ https://huggingface.co/models?search=D-NeRV
+
+
+965. NeRV
+
+GitHub:
+
+ https://github.com/umd-hilab/NeRV
+
+Hugging Face:
+
+ https://huggingface.co/models?search=NeRV
+
+
+966. HNeRV
+
+GitHub:
+
+ https://github.com/haochen-rye/HNeRV
+
+Hugging Face:
+
+ https://huggingface.co/models?search=HNeRV
+
+
+967. E-NeRV
+
+GitHub:
+
+ https://github.com/umd-hilab/E-NeRV
+
+Hugging Face:
+
+ https://huggingface.co/models?search=E-NeRV
+
+
+968. NVP
+
+GitHub:
+
+ https://github.com/facebookresearch/Neural_3D_Interactive
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Neural%20Voxel%20Prior
+
+
+969. Neural Volumes
+
+GitHub:
+
+ https://github.com/facebookresearch/neuralvolumes
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Neural%20Volumes
+
+
+970. DeepVoxels
+
+GitHub:
+
+ https://github.com/vsitzmann/deepvoxels
+
+Hugging Face:
+
+ https://huggingface.co/models?search=DeepVoxels
+
+
+971. PixelNeRF
+
+GitHub:
+
+ https://github.com/sxyu/pixel-nerf
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PixelNeRF
+
+
+972. GRF
+
+GitHub:
+
+ https://github.com/zhengqili/Neural-Scene-Flow-Fields
+
+Hugging Face:
+
+ https://huggingface.co/models?search=GRF%20NeRF
+
+
+973. IBRNet
+
+GitHub:
+
+ https://github.com/googleinterns/IBRNet
+
+Hugging Face:
+
+ https://huggingface.co/models?search=IBRNet
+
+
+974. MVSNeRF
+
+GitHub:
+
+ https://github.com/apchenstu/mvsnerf
+
+Hugging Face:
+
+ https://huggingface.co/models?search=MVSNeRF
+
+
+975. GeoNeRF
+
+GitHub:
+
+ https://github.com/riceroll/GeoNeRF
+
+Hugging Face:
+
+ https://huggingface.co/models?search=GeoNeRF
+
+
+976. RegNeRF
+
+GitHub:
+
+ https://github.com/google-research/regnerf
+
+Hugging Face:
+
+ https://huggingface.co/models?search=RegNeRF
+
+
+977. DietNeRF
+
+GitHub:
+
+ https://github.com/ethanweber/dietnerf
+
+Hugging Face:
+
+ https://huggingface.co/models?search=DietNeRF
+
+
+978. FreeNeRF
+
+GitHub:
+
+ https://github.com/wyysf-98/FreeNeRF
+
+Hugging Face:
+
+ https://huggingface.co/models?search=FreeNeRF
+
+
+979. BARF-NeRF
+
+GitHub:
+
+ https://github.com/chenhsuanlin/bundle-adjusting-NeRF
+
+Hugging Face:
+
+ https://huggingface.co/models?search=BARF-NeRF
+
+
+980. NoPe-NeRF
+
+GitHub:
+
+ https://github.com/ActiveVisionLab/nope-nerf
+
+Hugging Face:
+
+ https://huggingface.co/models?search=NoPe-NeRF
+
+
+981. NerfingMVS
+
+GitHub:
+
+ https://github.com/weiyithu/NerfingMVS
+
+Hugging Face:
+
+ https://huggingface.co/models?search=NerfingMVS
+
+
+982. NeuralRecon
+
+GitHub:
+
+ https://github.com/zju3dv/NeuralRecon
+
+Hugging Face:
+
+ https://huggingface.co/models?search=NeuralRecon
+
+
+983. NeuralRecon-W
+
+GitHub:
+
+ https://github.com/zju3dv/NeuralRecon
+
+Hugging Face:
+
+ https://huggingface.co/models?search=NeuralRecon
+
+
+984. Atlas
+
+GitHub:
+
+ https://github.com/magicleap/Atlas
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Atlas%203D%20Reconstruction
+
+
+985. VoRTX
+
+GitHub:
+
+ https://github.com/angeladai/VoRTX
+
+Hugging Face:
+
+ https://huggingface.co/models?search=VoRTX
+
+
+986. MonoScene
+
+GitHub:
+
+ https://github.com/astra-vision/MonoScene
+
+Hugging Face:
+
+ https://huggingface.co/models?search=MonoScene
+
+
+987. OccFormer
+
+GitHub:
+
+ https://github.com/zhangyp15/OccFormer
+
+Hugging Face:
+
+ https://huggingface.co/models?search=OccFormer
+
+
+988. SurroundOcc
+
+GitHub:
+
+ https://github.com/weiyithu/SurroundOcc
+
+Hugging Face:
+
+ https://huggingface.co/models?search=SurroundOcc
+
+
+989. TPVFormer
+
+GitHub:
+
+ https://github.com/wzzheng/TPVFormer
+
+Hugging Face:
+
+ https://huggingface.co/models?search=TPVFormer
+
+
+990. VoxFormer
+
+GitHub:
+
+ https://github.com/NVlabs/VoxFormer
+
+Hugging Face:
+
+ https://huggingface.co/models?search=VoxFormer
+
+
+991. Occ3D
+
+GitHub:
+
+ https://github.com/Tsinghua-MARS-Lab/Occ3D
+
+Hugging Face:
+
+ https://huggingface.co/datasets?search=Occ3D
+
+
+992. OccNet
+
+GitHub:
+
+ https://github.com/autonomousvision/occupancy_networks
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Occupancy%20Networks
+
+
+993. ConvONet
+
+GitHub:
+
+ https://github.com/autonomousvision/convolutional_occupancy_networks
+
+Hugging Face:
+
+ https://huggingface.co/models?search=ConvONet
+
+
+994. IF-Net
+
+GitHub:
+
+ https://github.com/jchibane/if-net
+
+Hugging Face:
+
+ https://huggingface.co/models?search=IF-Net%203D
+
+
+995. POCO
+
+GitHub:
+
+ https://github.com/valeoai/POCO
+
+Hugging Face:
+
+ https://huggingface.co/models?search=POCO%203D
+
+
+996. DeepSDF
+
+GitHub:
+
+ https://github.com/facebookresearch/DeepSDF
+
+Hugging Face:
+
+ https://huggingface.co/models?search=DeepSDF
+
+
+997. Occupancy Networks
+
+GitHub:
+
+ https://github.com/autonomousvision/occupancy_networks
+
+Hugging Face:
+
+ https://huggingface.co/models?search=Occupancy%20Networks
+
+
+998. DISN
+
+GitHub:
+
+ https://github.com/laughtervv/DISN
+
+Hugging Face:
+
+ https://huggingface.co/models?search=DISN%203D
+
+
+999. PIFu
+
+GitHub:
+
+ https://github.com/shunsukesaito/PIFu
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PIFu
+
+
+1000. PIFuHD
+
+GitHub:
+
+ https://github.com/facebookresearch/pifuhd
+
+Hugging Face:
+
+ https://huggingface.co/models?search=PIFuHD
+
+
+
+
+.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
