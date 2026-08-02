@@ -1311,14 +1311,10 @@ git push origin add-new-models
 
 هذا الفهرس نفسه مُرخَّص تحت [MIT License](LICENSE).
 
----
-
 ## 📞 التواصل
 
-- **GitHub:** [@aiksa2090](https://github.com/aiksa2090)
-- **البريد الإلكتروني:** customer.service.ai.2090@gmail.com
-
----
+* **GitHub:** [@aiksa2090](https://github.com/aiksa2090)
+* **الهاتف:** [+966 50 365 2468](tel:+966503652468) (المملكة العربية السعودية)
 
 <div align="center">
 
